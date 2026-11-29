@@ -37,7 +37,7 @@ export const browserScript=`(()=>{${labRuntime}
   U.curve(l,inner,C.mint,false,{'stroke-width':3});U.curve(l,outer,C.red,true,{'stroke-width':3});
   dot(l,a1.x(.5),a1.y(integ(0,1,sv,.5,200).y),6,C.gold);
   const g=matchGaps(sv,uv);
-  const bar=(x,y,val,color,label)=>{const w=100*clamp(val,-1,1);U.line(r,x,y,x+200,y,'#3e5351',{'stroke-width':1});U.line(r,x+100,y-6,x+100,y+6,'#3e5351',{'stroke-width':1});U.node(r,'rect',{x:val>=0?x+100:x+100-w,y:y-7,width:Math.abs(w),height:14,fill:color,opacity:.9});text(r,x,y-16,label,{'text-anchor':'start'});text(r,x+205,y+5,U.fmt(val,4),{'text-anchor':'start'});};
+  const bar=(x,y,val,color,label)=>{const w=100*clamp(val,-1,1);U.line(r,x,y,x+200,y,'#3e5351',{'stroke-width':1});U.line(r,x+100,y-6,x+100,y+6,'#3e5351',{'stroke-width':1});U.node(r,'rect',{x:val>=0?x+100:x+100+w,y:y-7,width:Math.abs(w),height:14,fill:color,opacity:.9});text(r,x,y-16,label,{'text-anchor':'start'});text(r,x+205,y+5,U.fmt(val,4),{'text-anchor':'start'});};
   text(r,405,25,'拟合点处的差值（零才是完整解）');
   bar(405,80,g.gapY,C.mint,'gapY = y左 − y右');
   bar(405,140,g.gapS,C.red,'gapS = 斜率左 − 斜率右');

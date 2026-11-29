@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {hayashi,hayashiTeff,coreFrac,profileSegments,DASHED,DOTTED,CIRCLES,TRACK,E_TRACK_STEPS} from './activities/v3-ch11.mjs';
+import {hayashi,hayashiTeff,coreFrac,profileSegments,trackCentralTemp,trackProfile,DASHED,DOTTED,CIRCLES,TRACK,E_TRACK_STEPS} from './activities/v3-ch11.mjs';
 import {integ,matchGaps,SOLUTION} from './activities/v3-ch12.mjs';
 import {MODELS,pressureRatio,modelReadout} from './activities/v3-ch13.mjs';
 const near=(a,b,tol=1e-9)=>assert.ok(Math.abs(a-b)<tol*Math.max(1,Math.abs(b)),`${a} != ${b}`);
@@ -35,6 +35,19 @@ test('辐射核深度随 E 单调，剖面按梯度积分、温度向外递减',
  assert.ok(profileSegments(1,100,45.48,3.56).grads[0]>profileSegments(1,1,45.48,3.56).grads[0]);
  // 辐射核使剖面变平：同一表面锚点下中心温度更低（图 11.7）
  assert.ok(profileSegments(1,1,32.22,3.56).logTc<profileSegments(1,1,45.48,3.56).logTc);
+});
+
+test('图11.3 收缩轨迹：中心温度维里标度单调上升，终点对齐表13.1',()=>{
+ let prev=0;
+ for(const [E] of E_TRACK_STEPS){
+  const c=CIRCLES[String(E)],prof=trackProfile(1,1,E,c[0],c[1]),tc=10**prof.logTc;
+  assert.ok(tc>prev,`中心温度不单调 @E=${E}: ${tc}`);
+  prev=tc;
+ }
+ const start=trackProfile(1,1,45.48,CIRCLES['45.48'][0],CIRCLES['45.48'][1]);
+ assert.ok(3e6<10**start.logTc&&10**start.logTc<5e6,`早期中心温度 ${10**start.logTc}`);
+ const end=trackProfile(1,1,5,CIRCLES['5'][0],CIRCLES['5'][1]);
+ near(10**end.logTc,1.362e7,1e-9); // 表 13.1 零龄太阳
 });
 
 test('打靶：RK4 对照解析解，两端匹配 gap 双零',()=>{
