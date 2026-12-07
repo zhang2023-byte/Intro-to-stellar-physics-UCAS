@@ -169,3 +169,4 @@ test('课程页提供本机高亮工具并使用课程级存储键',()=>{
 import './v3-tests.mjs';
 import './v3-nuclear-tests.mjs';
 import './v3-ch11-13-tests.mjs';
+import './v3-ch14-tests.mjs';
