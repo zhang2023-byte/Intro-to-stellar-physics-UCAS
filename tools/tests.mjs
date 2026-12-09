@@ -170,3 +170,4 @@ import './v3-tests.mjs';
 import './v3-nuclear-tests.mjs';
 import './v3-ch11-13-tests.mjs';
 import './v3-ch14-tests.mjs';
+import './v3-ch15-tests.mjs';
