@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>恒星形成：引力失稳、云的碎裂与原恒星</title><style>:root{--paper:#f7f5ef;--ink:#203635;--muted:#647773;--teal:#176b64;--line:#d9e0d8;--wash:#edf1e8;--warm:#a3572d;--serif:"Iowan Old Style","Palatino Linotype","Songti SC","Noto Serif CJK SC",serif;--sans:"Avenir Next","PingFang SC","Microsoft YaHei",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans)}button,input,select,textarea{font:inherit}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:5px}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #bd7b3c;outline-offset:4px}button:disabled{cursor:default}.topbar{max-width:1400px;margin:auto;padding:23px 42px;border-bottom:1px solid var(--line);display:flex;gap:16px;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.12em}.topbar a{text-decoration:none}.page-grid{max-width:1350px;margin:auto;padding:0 42px;display:grid;grid-template-columns:205px minmax(0,1fr);gap:60px}.sidebar{position:sticky;top:25px;align-self:start;padding-top:55px}.eyebrow{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}.sidebar nav{display:flex;flex-direction:column}.sidebar nav a{display:flex;gap:13px;text-decoration:none;padding:10px 0;font-size:13px}.sidebar nav small{color:var(--muted);font-variant-numeric:tabular-nums}.sidebar-note{margin-top:45px;font-size:12px;color:var(--muted)}main{min-width:0}.hero{padding:54px 0 43px;border-bottom:1px solid var(--line)}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.35}h1{font-size:clamp(36px,5vw,66px);letter-spacing:-.045em;margin:18px 0 24px}h2{font-size:28px;margin:0}h3{font-size:21px;margin-top:30px}.lead{font-size:19px;max-width:680px;color:#536a66}.hero-meta{display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:25px;font-size:11px;color:var(--muted)}.lesson-section{padding:43px 0;border-bottom:1px solid var(--line)}.section-heading{display:flex;gap:15px;align-items:baseline;margin-bottom:23px}.section-heading h2{flex:1}.section-number{font:italic 20px var(--serif);color:var(--teal)}.feedback-link{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;gap:7px;min-height:44px;padding:8px 15px;border:1px solid #ae762c;border-radius:8px;background:#f2c879;color:#39280f;font-size:14px;font-weight:700;line-height:1.5;white-space:nowrap;text-decoration:none;box-shadow:0 2px 4px #39280f18}.feedback-link::before{content:"";width:16px;height:14px;box-sizing:border-box;border:2px solid currentColor;border-radius:5px 5px 5px 0}.feedback-link:hover{background:#eab65b;border-color:#80551e}.feedback-link:focus-visible{outline:3px solid #986118;outline-offset:4px}.explorer .feedback-link:focus-visible{outline-color:#fff3ce}.lesson-section p{margin:15px 0}.lesson-section li{margin:9px 0}strong{font-weight:650}blockquote{margin:24px 0;padding:13px 23px;background:var(--wash);border-left:3px solid var(--teal)}blockquote p{margin:5px 0!important}table{border-collapse:collapse;width:100%;font-size:14px;margin:23px 0}th,td{border-bottom:1px solid var(--line);padding:14px 12px;text-align:left;vertical-align:top}th{background:var(--wash);font-weight:600}code{font-size:.9em;background:#edf0e9;padding:2px 5px;border-radius:3px}pre{overflow:auto}math[display="block"]{font-size:1.7em;padding:22px 10px;margin:22px 0;background:var(--wash);overflow:auto}img,svg{max-width:100%;height:auto}.activity{background:#e9efea;border:1px solid #d2ded4;padding:23px;border-radius:4px;margin:25px 0}.activity-head{display:flex;justify-content:space-between;gap:15px}.slider-label{display:block;margin-top:20px;font-size:14px}.slider-label output{font-size:26px;color:var(--teal);font-weight:650;margin-left:10px}.slider-label input{display:block;width:100%;accent-color:var(--teal);margin-top:15px;min-height:32px}.activity svg{display:block;width:100%;margin:18px 0 0}.activity svg text{font:13px var(--sans);fill:var(--ink)}.readouts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ccd9ce;padding-top:17px;gap:20px}.readouts span{display:block;font-size:12px;color:var(--muted)}.readouts strong{font:34px var(--serif);font-variant-numeric:tabular-nums}.caption{font-size:12px;color:var(--muted);line-height:1.7}.quiz-summary{font-size:13px;padding:12px 0;color:var(--teal)}.quiz-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:15px 0 22px}.quiz-card{background:#fffdf8;border:1px solid var(--line);padding:22px;min-width:0}.quiz-card fieldset{border:0;padding:0;margin:0;min-width:0}.quiz-card legend{font-size:16px;font-weight:550;padding:0;margin-bottom:17px}.quiz-card legend .eyebrow{margin-bottom:9px}.option{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;background:var(--paper);margin:7px 0;font-size:14px;cursor:pointer;border:1px solid transparent}.option:has(input:checked){border-color:var(--teal);background:#edf3eb}.option input{accent-color:var(--teal);margin:7px 0 0;flex-shrink:0}.quiz-actions{display:flex;gap:13px;flex-wrap:wrap;align-items:center;margin-top:18px}.primary,.secondary{padding:8px 18px;border:1px solid var(--teal);border-radius:2px;font-size:13px}.primary{background:var(--teal);color:white}.primary:hover{background:#10594f}.secondary{background:transparent;color:var(--teal)}.answer-note{font-size:13px;padding:12px 14px;margin:16px 0 8px;border-left:3px solid var(--teal);background:var(--wash)}.answer-note.wrong{border-color:var(--warm);background:#f7ece1}.concept-link{display:block;font-size:11px;margin-top:14px}.sources{padding:32px 0 45px;font-size:12px;color:var(--muted)}.sources h2{font-size:19px}.sources li{margin:12px 0}.sources ul{padding-left:18px}.home{max-width:1080px;padding:0 42px;margin:auto}.home .hero{padding:70px 0 50px}.home h1{font-size:clamp(44px,7vw,86px)}.course-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:25px;margin:35px 0}.course-card{padding:28px;border:1px solid var(--line);border-top:3px solid var(--teal);background:#fffdf8}.course-card h2 a{text-decoration:none}.course-card>p{font-size:15px}.course-card>a{font-size:13px}dialog{border:1px solid var(--line);border-radius:5px;padding:28px;width:min(620px,calc(100% - 24px));max-height:90vh;color:var(--ink);background:var(--paper)}dialog::backdrop{background:#142b29aa}dialog h2{font-size:25px}.dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.dialog-heading button{border:0;background:transparent;font-size:28px;padding:0 6px}dialog label{display:block;margin:14px 0;font-size:13px}dialog textarea,dialog select{display:block;width:100%;margin-top:6px;border:1px solid #bbc9bc;background:#fffdf8;padding:10px;color:var(--ink);font-size:14px;border-radius:2px}dialog textarea{resize:vertical}.dialog-actions{display:flex;flex-wrap:wrap;gap:12px}dialog [data-feedback-context]{font-size:12px;color:var(--muted);overflow-wrap:anywhere}[data-feedback-status]{font-size:13px}.skip{position:absolute;left:20px;top:-100px;padding:10px;background:white;z-index:5}.skip:focus{top:10px}[hidden]{display:none!important}@media(max-width:1000px){.page-grid{grid-template-columns:155px minmax(0,1fr);gap:30px;padding:0 25px}.quiz-grid{grid-template-columns:1fr}.section-heading{flex-wrap:wrap}.section-heading h2{font-size:25px}}@media(max-width:700px){body{font-size:16px}.topbar{padding:16px 20px;font-size:10px}.page-grid{display:block;padding:0 20px}.sidebar{position:static;padding-top:20px}.sidebar>.eyebrow,.sidebar-note{display:none}.sidebar nav{flex-direction:row;gap:14px;overflow-x:auto;padding-bottom:8px}.sidebar nav a{font-size:11px;white-space:nowrap;padding:5px 0}.sidebar nav small{display:none}.hero{padding:24px 0 30px}.hero-meta{gap:8px 14px}.lead{font-size:17px}.lesson-section{padding:30px 0}.section-heading{gap:10px;margin-bottom:18px}.section-heading h2{font-size:24px}.section-heading>.feedback-link{margin-left:30px}.quiz-card{padding:18px}.activity{padding:15px}.readouts strong{font-size:29px}table{font-size:12px}th,td{padding:9px 6px;overflow-wrap:anywhere}.home{padding:0 20px}.home .hero{padding:45px 0 30px}dialog{padding:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.sidebar,.feedback-link,.quiz-actions,.topbar,.concept-link,[data-reset-quiz]{display:none}.page-grid{display:block;padding:0}.quiz-grid{display:block}.quiz-card{break-inside:avoid;margin:10px 0}body{background:white}.hero{padding:10px 0}dialog{display:none}}
+/* Self-study: warm reading paper, dark instrument panels, no external fonts. */
+:root{--paper:#f4f1e9;--ink:#253443;--teal:#315f78;--muted:#667480;--line:#d7d8d3;--wash:#e9ece9}
+.hero h1{max-width:900px}.hero .eyebrow{color:#9a6936}.hero{padding-bottom:28px}.study-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:13px}.step-pager{display:flex;justify-content:space-between;padding:24px 0}.step-pager button:disabled{opacity:.35}.sidebar nav a[aria-current]{color:#213c51;font-weight:700;border-right:3px solid #b8793e}.lesson-section{padding-top:30px}.lesson-section>p{max-width:780px}.explorer{background:#142538;color:#e2ebef;border:0;border-radius:10px;padding:26px;margin:24px 0}.explorer .eyebrow{color:#e9b770}.explorer h3{font-size:27px;margin:10px 0}.explorer .prediction{color:#d3dfe5;font-size:15px;max-width:680px}.lab-layout{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:20px;align-items:center}.lab-plot{min-width:0}.explorer svg text{fill:#c6d4de;font-size:14px}.explorer .caption{color:#a8bac8;font-size:11px}.lab-controls{border-left:1px solid #405165;padding-left:20px}.lab-control{font-size:12px;display:block;margin:15px 0 25px}.lab-control output{display:block;color:#eab76f;font-size:24px;font-variant-numeric:tabular-nums}.lab-control input{display:block;width:100%;accent-color:#eab76f;min-height:32px;margin-top:8px}.lab-control select{background:#24394c;color:#e1e9ef;width:100%;padding:8px 5px;border:1px solid #526575;font-size:12px;margin-top:8px}.lab-result{border-top:1px solid #405165;padding-top:16px;font-size:14px;color:#e9c58d;min-height:65px}.lesson-section details{border:1px solid #c8d3da;border-left:3px solid #537b95;border-radius:5px;padding:16px 20px;background:#f9faf8;margin:22px 0;font-size:15px}.lesson-section summary{font-weight:650;color:#315f78;cursor:pointer;line-height:1.7}.lesson-section details[open] summary{margin-bottom:14px}.lesson-section details p{max-width:760px}.read-book{background:#e9e4d8;border-radius:4px;padding:15px 20px;font-size:14px}.read-book strong{color:#845a32}.takeaway{font-family:var(--serif);font-size:22px;border-left:3px solid #bf8c50;padding:5px 20px;margin:24px 0}.sources{border-top:1px solid var(--line)}.quiz-grid{grid-template-columns:1fr}.quiz-card{border-radius:5px}.quiz-summary{font-size:12px}.hero-meta{font-size:12px}.course-card{border-top-color:#a67b47}.course-card h2{font-size:25px}@media(min-width:1200px){.page-grid{grid-template-columns:185px minmax(0,1fr);gap:45px;max-width:1440px}.hero h1{font-size:58px}}
+@media(max-width:850px){.lab-layout{grid-template-columns:1fr}.lab-controls{border-left:0;border-top:1px solid #405165;padding:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.lab-control{margin:10px 0}.explorer{padding:18px}.lab-result{min-height:0}.explorer svg text{font-size:16px}}
+@media(max-width:700px){.study-controls{font-size:11px;gap:8px}.study-controls button{white-space:nowrap;padding:6px 10px}.sidebar nav a[aria-current]{border-right:0;border-bottom:2px solid #b8793e}.explorer h3{font-size:23px}.explorer .prediction{font-size:14px}.lab-controls{grid-template-columns:1fr}.lab-control output{display:inline;font-size:20px;margin-left:12px}.lesson-section details{padding:13px 15px}.takeaway{font-size:20px}.lab-result{font-size:13px}.hero h1{font-size:36px}}
+@media print{.lesson-section[hidden]{display:block!important}.study-controls,.step-pager{display:none}}
+
+.hero{padding-top:30px}.hero h1{margin:12px 0 16px}.study-controls{padding:12px 0}.explorer svg{margin-top:10px}@media(max-width:700px){.explorer svg text{font-size:23px}.explorer svg{min-height:175px}.hero{padding-top:20px}.hero h1{font-size:34px}math[display="block"]{font-size:1.18em}}
+
+.activity-head{justify-content:flex-end}.dialog-actions a.primary{text-decoration:none;display:inline-block}.hero-meta{margin-top:16px}.home .hero{padding:30px 0}.home h1{font-size:48px}.topbar{letter-spacing:0}.sidebar{padding-top:30px}
+
+/* Reading and keyboard access for lesson revision 1.2.0. */
+summary:focus-visible{outline:3px solid #8b541f;outline-offset:4px}
+math[display="block"]{display:block;max-width:100%;overflow-x:auto;font-size:1.18em}
+.lesson-section p,.lesson-section li{overflow-wrap:anywhere}
+@media(max-width:700px){math[display="block"]{font-size:1em}}
+
+/* Keep review links compact and offer a direct return to the originating question. */
+.concept-link{display:flex;align-items:center;width:fit-content;max-width:100%;min-height:44px;padding:8px 10px;margin-top:18px;font-size:13px;line-height:1.5;border-radius:4px}
+.concept-link:hover{background:var(--wash)}
+.quiz-return{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:10;max-width:calc(100vw - 32px);min-height:44px;padding:11px 18px;border:1px solid var(--teal);border-radius:8px;background:var(--teal);color:#fff;font-size:14px;font-weight:600;line-height:1.5;box-shadow:0 4px 16px #20363533}
+.quiz-return:hover{background:#10594f}
+.quiz-card:focus-visible{outline:3px solid #bd7b3c;outline-offset:4px}
+@media print{.quiz-return,.concept-link{display:none}}
+
+/* Book covers and a quiet, paper-like table of contents. */
+.library-home{max-width:1180px;margin:auto;padding:0 48px}.library-heading{display:grid;grid-template-columns:1.15fr 1fr;column-gap:80px;padding:58px 0 46px;border-bottom:1px solid var(--line)}.library-kicker{font-size:12px;color:#876037;letter-spacing:.12em;margin:0 0 20px}.library-heading .library-kicker{grid-column:1/-1}.library-heading h1{font-size:clamp(40px,5vw,64px);line-height:1.23;letter-spacing:.03em;margin:0}.library-intro{align-self:end;max-width:370px;font-size:16px;color:var(--muted);margin:0 0 6px}.bookshelf{display:grid;grid-template-columns:1fr 1fr;gap:100px;padding:55px 35px 65px}.book-entry{min-width:0}.book-link{display:block;text-decoration:none;max-width:310px;margin:auto}.book-cover{position:relative;isolation:isolate;aspect-ratio:1055/1491;background:#090d12;color:#faf3e7;box-shadow:inset 5px 0 5px #ffffff20,10px 12px 0 -7px #d8d1c3,18px 23px 30px -16px #1c253366;border-radius:2px 5px 5px 2px;overflow:hidden}.book-cover:after{content:"";position:absolute;inset:0;box-shadow:inset 6px 0 8px #ffffff16;pointer-events:none;border-left:3px solid #ffffff17}.book-cover img{display:block;position:absolute;width:100%;height:100%;object-fit:cover;z-index:-1}.cover-title{padding:27px 23px 22px;background:linear-gradient(#05090ded,#05090d7a,transparent);line-height:1.5}.cover-title>span:first-child{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.05em}.cover-title strong{display:block;font-family:var(--serif);font-size:29px;font-weight:500;margin:7px 0}.cover-volume{font-size:12px;color:#e9bd7e;letter-spacing:.2em}.cover-author{position:absolute;bottom:0;left:0;right:0;padding:32px 23px 21px;background:linear-gradient(transparent,#05090dcc);font-size:11px;letter-spacing:.03em}.book-link{transition:transform .2s}.book-link:hover{transform:translateY(-5px)}.book-description{max-width:360px;margin:26px auto 0}.book-description h2{font-size:23px}.book-description p{font-size:14px;color:var(--muted);margin:12px 0 16px}.catalog-link{font-size:14px;text-decoration:none;border-bottom:1px solid #a78c6a;padding-bottom:5px}.catalog-link span{margin-left:15px}.library-footer{padding:30px 0 45px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:45px}.library-footer h2{font-size:21px}.library-footer p{font-size:13px;color:var(--muted);margin:0}.volume-layout{max-width:1230px;margin:auto;padding:45px 45px 0;display:grid;grid-template-columns:260px minmax(0,1fr);gap:75px}.volume-book{align-self:start;position:sticky;top:35px}.volume-book>p{font-size:12px;color:var(--muted);margin-top:23px}.volume-book .cover-title{padding:23px 19px}.volume-book .cover-title strong{font-size:25px}.volume-book .cover-title>span:first-child{font-size:14px}.volume-heading{padding:5px 0 25px;border-bottom:2px solid #9c7c54}.volume-heading h1{font-size:44px;margin:0 0 20px;letter-spacing:0}.volume-heading>p:last-child{font-size:15px;color:var(--muted);margin-bottom:0}.chapter-list{list-style:none;margin:0;padding:0}.chapter-row{display:grid;grid-template-columns:36px minmax(0,1fr) 84px;gap:16px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:25px}.chapter-number{font:italic 23px var(--serif);color:#9b8569;align-self:start;line-height:1.4}.chapter-row h2{font-size:21px;line-height:1.5}.chapter-row p{font-size:13px;color:var(--muted);margin:8px 0 0}.start-learning{font-size:12px;text-decoration:none;white-space:nowrap;color:#375d71}.chapter-pending{font-size:12px;color:#77796f;text-align:right}.chapter-row.available{background:linear-gradient(90deg,#e8e6de50,transparent)}.directory-link{display:block;font-size:13px;text-decoration:none;padding:0 0 17px;border-bottom:1px solid var(--line)}.nav-heading{font-size:11px;color:var(--muted);letter-spacing:.12em;margin:20px 0 10px}.sidebar nav a{border-radius:3px;padding:8px 9px;margin:2px 0;line-height:1.55}.sidebar nav a:hover{background:#e7e6df}.sidebar nav a[aria-current]{background:#e8e5da;border-right:3px solid #a88048}.topbar>span:last-child{flex-shrink:0}.topbar{font-size:12px;letter-spacing:0}
+@media(max-width:900px){.bookshelf{gap:55px;padding-left:0;padding-right:0}.library-heading{gap:25px}.volume-layout{grid-template-columns:190px minmax(0,1fr);gap:35px;padding:35px 25px 0}.volume-book .cover-title strong{font-size:21px}.volume-book .cover-title>span:first-child{font-size:11px}.volume-book .cover-title{padding:18px 14px}.chapter-row{grid-template-columns:27px minmax(0,1fr);gap:8px 13px}.start-learning,.chapter-pending{grid-column:2;text-align:left}.volume-heading h1{font-size:35px}}
+@media(max-width:700px){.library-home{padding:0 24px}.library-heading{display:block;padding:35px 0}.library-heading h1{font-size:41px}.library-intro{margin-top:23px;font-size:14px}.bookshelf{grid-template-columns:1fr;gap:48px;padding:35px 6px 45px}.book-link{max-width:280px}.book-description{max-width:300px}.library-footer{display:block;padding-top:25px}.library-footer p{margin-top:14px}.volume-layout{display:block;padding:25px 20px 0}.volume-book{position:static;display:none}.volume-heading h1{font-size:34px}.volume-heading .library-kicker{margin-bottom:12px}.chapter-row{padding:20px 0}.chapter-row h2{font-size:21px}.topbar{padding:16px 20px;gap:15px;align-items:flex-start}.topbar a{line-height:1.5}.topbar span{font-size:10px}.directory-link{padding-bottom:12px}.nav-heading{display:none}.sidebar nav{flex-direction:row;flex-wrap:wrap;gap:4px 8px;overflow:visible;margin-top:12px}.sidebar nav a{white-space:normal;font-size:12px;padding:6px 8px;background:#ece9df}.sidebar nav a[aria-current]{border-right:0;border-bottom:2px solid #a88048}.sidebar{padding-top:20px}.sidebar nav small{display:inline}.library-kicker{letter-spacing:.06em}}
+@media(prefers-reduced-motion:reduce){.book-link{transition:none}}
+
+.topbar .github-project{display:inline-flex;align-items:center;justify-content:center;gap:9px;flex-shrink:0;min-height:44px;padding:8px 14px;border:1px solid #24292f;border-radius:8px;background:#24292f;color:#fff;font-size:13px;font-weight:600;line-height:1.5;text-decoration:none}.github-project svg{flex-shrink:0}.topbar .github-project:hover{background:#414851;border-color:#414851}.topbar .github-project:focus-visible{outline:3px solid #a88048;outline-offset:4px}
+
+/* Keep scientific symbols legible in prose, tables and exercises. */
+math{font-family:"STIX Two Math","Cambria Math",math;line-height:1.5}
+td math,.quiz-card math{font-size:1.08em}
+td math{white-space:nowrap}
+.answer-note strong{display:block;margin-bottom:.35em}
+@media(max-width:700px){.lesson-section table{font-size:14px}.quiz-card math{font-size:1em}}
+
+.highlight-tools{display:flex;align-items:center;gap:9px 14px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;flex-wrap:wrap}
+.highlight-help{flex-basis:100%;max-width:820px;margin-top:2px;padding:12px 16px;border:1px solid var(--line);border-left:3px solid #b8793e;border-radius:5px;background:#f9faf6}
+.highlight-help h3{margin:0 0 8px;font-size:15px}
+.highlight-help ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.highlight-help li{font-size:13px;line-height:1.75;color:#3f4d59}
+.highlight-help strong{color:#213c51}
+.highlight-actions{display:flex;align-items:center;gap:9px 10px;flex-wrap:nowrap}
+.highlight-tools .secondary{min-height:40px;padding:7px 12px}
+.highlight-add-button{width:42px;padding:7px 0!important;font-size:25px;line-height:1}
+.highlight-add-button span{display:block;transform:rotate(-18deg) translateY(-1px)}
+.highlight-tools button:disabled{opacity:.45}
+.highlight-tools [data-clear-armed]{background:#a3572d;border-color:#7c3f1d;color:#fff;font-weight:600}
+.highlight-file{position:relative;display:inline-flex;align-items:center;cursor:pointer}
+.highlight-file input{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.highlight-tools [data-highlight-status]{color:var(--muted);min-height:24px;line-height:1.7;flex:1 1 auto}
+mark.stellar-highlight{padding:0 .08em;border-radius:2px;background:#f2cf72;color:inherit;box-shadow:0 0 0 1px #b27b2b33}
+mark.stellar-highlight:focus-visible{outline:3px solid #8b541f;outline-offset:3px}
+@media(max-width:700px){.highlight-tools{align-items:stretch;flex-wrap:wrap}.highlight-actions{flex-wrap:wrap}.highlight-tools [data-highlight-status]{flex-basis:100%}.highlight-tools .secondary{min-height:44px}.highlight-add-button{width:46px}}
+
+.highlight-mode-toggle{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:25;width:52px;height:52px;padding:0;border:1px solid #9b681f;border-radius:50%;background:#f2cf72;color:#39280f;box-shadow:0 5px 18px #39280f3d;font-size:30px;line-height:1}
+.highlight-mode-toggle span{display:block;transform:rotate(-18deg) translateY(-1px)}
+.highlight-mode-toggle:hover{background:#eab65b;border-color:#80551e}
+.highlight-mode-toggle:focus-visible{outline:3px solid #8b541f;outline-offset:4px}
+.highlight-mode-active .quiz-return{bottom:max(82px,calc(env(safe-area-inset-bottom) + 66px))}
+@media(max-width:700px){.highlight-mode-toggle{width:50px;height:50px;font-size:29px}.highlight-mode-active .quiz-return{bottom:max(78px,calc(env(safe-area-inset-bottom) + 62px))}}
+
+.highlight-bubble{position:fixed;z-index:26;display:flex;gap:8px}
+.highlight-bubble button{min-height:40px;padding:7px 14px;border:1px solid #9b681f;border-radius:8px;background:#fdf3d7;color:#39280f;font-size:13px;cursor:pointer;box-shadow:0 5px 18px #39280f3d}
+.highlight-bubble button:hover{background:#f2cf72}
+.highlight-bubble button:focus-visible{outline:3px solid #8b541f;outline-offset:2px}
+@media(max-width:700px){.highlight-bubble button{min-height:44px}}
+@media(pointer:coarse){.highlight-mode-toggle{display:none!important}}
+
+@media print{
+ .highlight-tools,.highlight-mode-toggle,.highlight-bubble{display:none!important}
+ .lesson-section details:not([open]){display:block}
+ .lesson-section details{break-inside:avoid}
+ mark.stellar-highlight{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><a href="../index.html">UCAS 恒星内部结构与演化</a><span>更新于 2026-12-28</span></header><div class="page-grid"><aside class="sidebar"><a class="directory-link" href="../volume3.html">← 第三卷目录</a><p class="nav-heading">本章目录</p><nav aria-label="章节"><a href="#overview"><small>01</small>年轻星群与星际气体</a><a href="#jeans"><small>02</small>Jeans 判据与临界质量</a><a href="#adiabat"><small>03</small>绝热压缩与继续收缩的条件</a><a href="#times"><small>04</small>光学薄云的加热、冷却与自由落体</a><a href="#fragment"><small>05</small>光学深度与碎裂的限度</a><a href="#field"><small>06</small>角动量、磁场与收缩方向</a><a href="#birth"><small>07</small>原恒星、出生线与初始质量函数</a><a href="#exercises"><small>08</small>习题</a></nav></aside><main id="main"><header class="hero"><h1>恒星形成：引力失稳、云的碎裂与原恒星</h1><p class="lead">从一团冷气体出发，比较引力、压力和散热的快慢，追踪云中较小的团块怎样独立收缩，以及年轻恒星何时才会显露出来。</p><div class="hero-meta"><span>《恒星天体物理学导论》第三卷 · 第 20 章</span></div><div class="highlight-tools" aria-label="正文高亮工具"><div class="highlight-actions"><button class="secondary highlight-add-button" type="button" data-highlight-add title="进入连续高亮模式" aria-label="进入连续高亮模式"><span aria-hidden="true">✎</span></button><button class="secondary" type="button" data-highlight-remove hidden>取消高亮</button><button class="secondary" type="button" data-highlight-clear disabled>清空高亮</button><button class="secondary" type="button" data-highlight-export>导出高亮</button><label class="secondary highlight-file">导入高亮<input type="file" accept="application/json,.json" data-highlight-import></label><button class="secondary" type="button" data-pdf-export>导出 PDF</button><button class="secondary" type="button" data-highlight-help-toggle aria-expanded="false" aria-controls="highlight-help">使用说明</button></div><span data-highlight-status role="status" aria-live="polite"></span><div class="highlight-help" id="highlight-help" data-highlight-help hidden><h3>高亮与导出 · 使用说明</h3><ul><li><strong>添加高亮</strong>——电脑：选中正文文字，稍停浮出「高亮」，点按生效；或点 ✎ 进入连续高亮模式，拖选停止约半秒自动打光，再点 ✎ 退出。手机：长按选中并拖动手柄调整，松手后点「高亮」或顶部 ✎；手机不启用自动连续高亮，避免调整选区时误操作。</li><li><strong>取消高亮</strong>——选中已有高亮文字（电脑可拖选或右键点它，手机长按后调整），点浮出的「取消高亮」。</li><li><strong>保存</strong>——高亮只保存在本机浏览器，按课程分开，最多 500 条。同一小节内可跨普通段落选择，每段分别保存和取消；选区应避开公式、代码、链接、标题、列表和交互区域。包含这些内容时请缩小选区。</li><li><strong>备份</strong>——「导出高亮」得到 JSON 文件，「导入高亮」可合并恢复；「清空高亮」删除本课全部高亮，不可撤销。</li><li><strong>导出 PDF</strong>——调起浏览器打印：自动展开折叠内容并保留当前交互图状态与高亮，在打印窗口选择「另存为 PDF」。</li></ul></div></div></header><section class="lesson-section" id="overview"><div class="section-heading"><span class="section-number">01</span><h2>年轻星群与星际气体</h2><button class="feedback-link" type="button" data-feedback="overview" data-label="年轻星群与星际气体">反馈</button></div><!-- 全章：从年轻星倒推形成，接第11章林忠四郎线及第17章星团；分别判断起缩、继续、碎裂和可见性，回到星族。 -->
+<!-- 诞生地；同团年龄；收缩时间；百万年；接年轻星团；限共同形成。 -->
+
+<p>在有些暗云旁边，既能找到很亮的 O 型星，也能找到光谱中带发射线的暗星。大质量星消耗燃料很快，原书举的例子中，有些亮星的年龄还不到一百万年。若旁边的小质量星和它们同时形成，就有可能还在向主序收缩。书中讨论的<strong>金牛座 T 型星</strong>（T Tauri stars）就是这样的年轻天体。</p>
+<p>为什么同一片云里能出现质量相差很大的星？先从云的边缘取一小团气体，看看它受到哪些力。这样能判断整片云能否开始收缩。接着要跟踪它在收缩时怎样散热，因为温度决定了云里更小的团块能否各自坍缩。最后再回到<a href="v3-ch17.html#color">年轻星团</a>，比较原恒星形成的时刻和我们第一次看见它的时刻。</p>
+<p>阅读：§20.1。</p>
+</section>
+<section class="lesson-section" id="jeans"><div class="section-heading"><span class="section-number">02</span><h2>Jeans 判据与临界质量</h2><button class="feedback-link" type="button" data-feedback="jeans" data-label="Jeans 判据与临界质量">反馈</button></div><!-- 哪种云先收缩；表面元；压力加速度与引力比较；10 K；接热演化；等温扰动初判。 -->
+
+<p>从云中心往外走，气体越来越稀薄。边缘的一小团气体受到两股相反的作用：内侧较大的压强把它往外推，云内物质的引力把它往里拉。若气团起初静止，哪一项大就决定它最先往哪里走。</p>
+<p>先取一团半径 R、质量 M 的球形云。引力加速度约为 GM/R²。对等温理想气体，压强与密度之比为 ℛT/μ，其中 ℛ 是气体常数，μ 是以氢原子质量为单位的平均粒子质量。把压强变化的距离估为 R，向外的加速度约为 ℛT/(μR)。因此要向内加速，就需要 GM/R 大于 ℛT/μ。</p>
+<p>要比较不同密度的云，可以用质量除以平均密度 ρ，先求出球的体积。这样就有 R = [3M/(4πρ)]<sup>1/3</sup>，于是左边变为 GM<sup>2/3</sup>(4πρ/3)<sup>1/3</sup>。两边取 3/2 次方，就能求出引力与压力相抵时的质量。我们把这个临界质量叫作 <strong>Jeans 质量</strong>（Jeans mass）：</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="临界质量等于几何系数乘括号内比值的二分之三次方，再除以密度的平方根；括号内为气体常数乘温度除以平均分子量和引力常数的乘积"><mrow><msub><mi>M</mi><mi>J</mi></msub><mo>=</mo><mi>A</mi><msup><mrow><mo>(</mo><mfrac><mrow><mi>ℛ</mi><mi>T</mi></mrow><mrow><mi>μ</mi><mi>G</mi></mrow></mfrac><mo>)</mo></mrow><mfrac><mn>3</mn><mn>2</mn></mfrac></msup><mfrac><mn>1</mn><msqrt><mi>ρ</mi></msqrt></mfrac></mrow></math></p>
+<p>刚才按孤立球估算，A = √[3/(4π)]。若从均匀介质里的正弦密度扰动出发，周围的气体也会施力。教材在式 (20.7) 后的数值例子采用后一种约定，取 A = π<sup>3/2</sup>。两者的系数不同，但温度升高都让气体更难收缩，密度增大则让它更容易收缩。</p>
+<div class="activity explorer v3lab" style="background:#10191d;border-radius:6px;border-top:3px solid #7de0bd" id="jeans-cloud" data-lesson-activity="jeansCloud"><div class="activity-head"><button class="feedback-link" data-feedback="jeans-cloud" data-label="引力和热压 · 临界质量" type="button">反馈</button></div><h3>引力和热压 · 临界质量</h3><p class="prediction">同一团气体加热后，要压得多密才能让引力占上风？选好温度，再逐渐增加密度，观察圆点在哪一侧。</p><div class="lab-layout" style="display:block"><div class="lab-plot"><svg viewBox="0 0 700 360" role="img" aria-label="引力和热压 · 临界质量"></svg><div style="display:flex;gap:10px;margin:16px 0"><button type="button" data-play aria-label="播放动画" title="播放动画" style="width:46px;height:46px;border:1px solid #7de0bd;border-radius:50%;background:#7de0bd;color:#10191d;font-size:19px">▶</button><button type="button" data-restart aria-label="重置动画" title="重置动画" style="width:46px;height:46px;border:1px solid #74878a;border-radius:50%;background:transparent;color:#eef4f5;font-size:24px">↺</button></div><div class="lab-result" aria-live="polite"></div></div><div class="lab-controls" style="border-left:0;padding-left:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 22px"><label class="lab-control">质量密度比的常用对数 <output data-out="density">1.6 </output><input data-param="density" data-unit="" aria-label="质量密度比的常用对数" type="range" min="0" max="5" step="0.01" value="1.6"></label><label class="lab-control">气体温度 <output data-out="temp">20 K</output><input data-param="temp" data-unit="K" aria-label="气体温度（K）" type="range" min="10" max="100" step="1" value="20"></label><label class="lab-control">平均粒子质量 μ <output data-out="mu">1 </output><input data-param="mu" data-unit="" aria-label="平均粒子质量 μ" type="range" min="1" max="2.4" step="0.1" value="1"></label><label class="lab-control">云质量 <output data-out="cloud">1000 M⊙</output><input data-param="cloud" data-unit="M⊙" aria-label="云质量（M⊙）" type="range" min="100" max="5000" step="50" value="1000"></label></div></div><p class="caption" style="font-size:13px;line-height:1.8">取教材扰动模型的近似值：10 K、μ = 1、参照密度约 1.66×10⁻²⁴ g/cm³ 时为 3000 M⊙。曲线图纵轴为质量的常用对数（太阳单位）。云的大小不按比例，箭头只表示初始合力方向。播放时改变的是密度，不是时间。</p></div>
+
+<p>白点越过金线时，云边缘的气体会改变最初的加速方向。为了算出分界点，先取 10 K、μ = 1、ρ ≈ 1.66×10⁻²⁴ g/cm³，此时临界质量约为 3000 M⊙。温度升到 100 K 会让它增大到原来的 10√10 倍，约为 9.5 万 M⊙。</p>
+<p>反过来，保持 10 K，密度增至原来的 100 倍，临界质量就降到约 300 M⊙。于是同一团 1000 M⊙ 的云，处在后一种环境中就有机会收缩。</p>
+<details>
+<summary>核对量级：为什么要保留参照密度</summary>
+
+<p>在 cgs 制下取 ℛ = 8.31×10⁷、G = 6.67×10⁻⁸、M⊙ = 2×10³³ g。若把 ρ 精确取成 10⁻²⁴ g/cm³，代入上式得到约 3900 M⊙。若按每立方厘米一个氢原子，取 ρ ≈ 1.66×10⁻²⁴ g/cm³，则得到约 3000 M⊙。上面的演示采用后一组近似值。单独调节 μ 时，气体的质量密度不变。</p>
+
+</details>
+
+<p>阅读：§20.2，式 (20.1)–(20.7)。</p>
+</section>
+<section class="lesson-section" id="adiabat"><div class="section-heading"><span class="section-number">03</span><h2>绝热压缩与继续收缩的条件</h2><button class="feedback-link" type="button" data-feedback="adiabat" data-label="绝热压缩与继续收缩的条件">反馈</button></div><!-- 引力占优多久；比较两条斜率；γ临界；八倍密度；接Jeans；不计耗散。 -->
+
+<p>气体向内落时会被压热。即使最初引力较强，升高的压强也可能逐渐追上来。要比较两者增长的快慢，先把云的质量和组成固定。在临界线上，T<sup>3/2</sup>/√ρ 保持不变，所以平衡温度随 ρ 的立方根上升。</p>
+<p>若来不及交换热量，理想气体就近似沿<strong>绝热线</strong>（adiabat）变化，T ∝ ρ<sup>γ−1</sup>。在同一张对数图上，把 γ − 1 和 1/3 比较即可。设密度增到 8 倍：</p>
+<table>
+<thead>
+<tr>
+<th>路径</th>
+<th>温度变为原来的多少</th>
+<th>起初引力占优的云随后怎样变化</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>平衡线</td>
+<td>8 的立方根，即 2 倍</td>
+<td>给出每个密度下的分界温度</td>
+</tr>
+<tr>
+<td>单原子气体，γ = 5/3</td>
+<td>4 倍</td>
+<td>升温比平衡线快，能逐渐接近力学平衡</td>
+</tr>
+<tr>
+<td>双原子气体，γ = 7/5</td>
+<td>约 2.30 倍</td>
+<td>仍比平衡线快，但追得较慢</td>
+</tr>
+<tr>
+<td>γ = 4/3</td>
+<td>2 倍</td>
+<td>与分界线平行，原来在哪一侧就留在哪一侧</td>
+</tr>
+</tbody></table>
+<p>若有效 γ 低于 4/3，温度上升得比平衡线慢，引力仍能占优。例如分子解离时，一部分压缩功用来拆开分子，气体就不那么容易升温。等分子大多解离后，气体还会不会继续收缩，就得重新看它能多快地散热。</p>
+<p>阅读：§20.3，式 (20.8)–(20.9)、图 20.1–20.2。</p>
+</section>
+<section class="lesson-section" id="times"><div class="section-heading"><span class="section-number">04</span><h2>光学薄云的加热、冷却与自由落体</h2><button class="feedback-link" type="button" data-feedback="times" data-label="光学薄云的加热、冷却与自由落体">反馈</button></div><!-- 膨胀能否变收缩；热过程对动力过程；时间排序；密度百倍；接绝热线；光能逸出。 -->
+
+<p>想象两团正在往外膨胀的云。第一团很快散热，第二团却不断从宇宙线得到能量。若只看它们最初的运动方向，就会漏掉第一团在降温后可能转为收缩的机会。</p>
+<p>在<strong>光学薄</strong>（optically thin）的云中，原子、分子和尘埃发出的辐射容易逃出去。宇宙线和 X 射线又能使气体电离，释放的电子通过碰撞加热周围物质。把单靠冷却使温度发生显著变化所需的时间记作 t<sub>c</sub>，把单靠加热所需的时间记作 t<sub>h</sub>。在密度暂时不变时，若前者更短，云就降温。</p>
+<p>还得比较云改变大小要花多久。压力占优时，膨胀时间约为半径除以声速，即 R/cₛ。引力远强于压力时，用<strong>自由落体时间</strong>（free-fall time）估计收缩快慢。按原书式 (20.13) 的时间尺度，</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="原书定义的自由落体时间尺度等于三除以三十二派乘引力常数乘密度的平方根"><mrow><msub><mi>t</mi><mi>f</mi></msub><mo>=</mo><msqrt><mfrac><mn>3</mn><mrow><mn>32</mn><mi>π</mi><mi>G</mi><mi>ρ</mi></mrow></mfrac></msqrt></mrow></math></p>
+<p>例如密度增加到 100 倍，留给气体散热的时间就缩短到十分之一。若冷却原来只需收缩时间的五分之一，而冷却时间本身不变，现在它就要用两个收缩时间。气体来不及散热，会更接近绝热压缩。</p>
+<p>用这个次序再读图 20.4。B、C 两团云最初都膨胀，先近乎等密度地冷却。较密的 C 在冷却变慢前就越过了力学平衡线，于是转向收缩；B 则继续膨胀。从另一边出发的 A 最初向内收缩，却因加热太快转为膨胀。较密的 D 能继续向内，随后压缩升温和辐射冷却相互抵消，沿着冷却时间与收缩时间相近的区域演化。</p>
+<p>阅读：§20.4，式 (20.10)–(20.14)、图 20.3–20.4。</p>
+</section>
+<section class="lesson-section" id="fragment"><div class="section-heading"><span class="section-number">05</span><h2>光学深度与碎裂的限度</h2><button class="feedback-link" type="button" data-feedback="fragment" data-label="光学深度与碎裂的限度">反馈</button></div><!-- 何时能分；穿过云的气柱；临界质量和光深；千百十；接冷却；几何与恒定不透明度。 -->
+
+<p>一团 1000 M⊙ 的云刚开始收缩时，里面一小块 100 M⊙ 的气体可能还撑得住自己。若大云能一边收缩一边散热，密度升高后，局部的 Jeans 质量就会降低。等它降到 100 M⊙ 以下，那块气体也可能自行收缩。再往后，连 10 M⊙ 的小块也有机会独立坍缩。这个过程叫<strong>碎裂</strong>（fragmentation）。</p>
+<p>要继续分下去，光子得能把压缩产生的热带走。对于均匀球，沿直径穿过的<strong>光学深度</strong>（optical depth）为 τ = 2κ<sub>g</sub>ρR，其中 κ<sub>g</sub> 是单位质量的不透明度。把 ρ = 3M/(4πR³) 代进去，得到</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="直径光学深度等于三乘质量不透明度乘质量除以二派半径平方"><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mn>3</mn><msub><mi>κ</mi><mi>g</mi></msub><mi>M</mi></mrow><mrow><mn>2</mn><mi>π</mi><msup><mi>R</mi><mn>2</mn></msup></mrow></mfrac></mrow></math></p>
+<p>固定质量和 κ<sub>g</sub>，半径减半时路程虽短了一半，密度却增为 8 倍。两项相乘，光学深度就增为 4 倍。于是原来 τ = 0.25 的云已经到了 τ = 1 附近，辐射开始难以逃出。</p>
+<div class="activity explorer v3lab" style="background:#10191d;border-radius:6px;border-top:3px solid #7de0bd" id="cloud-fragments" data-lesson-activity="cloudFragments"><div class="activity-head"><button class="feedback-link" data-feedback="cloud-fragments" data-label="从大云到小云 · 碎裂窗口" type="button">反馈</button></div><h3>从大云到小云 · 碎裂窗口</h3><p class="prediction">冷却能维持得越久，允许坍缩的最小团块会怎样变化？拖动转折位置，播放压缩过程，找出曲线最低点。</p><div class="lab-layout" style="display:block"><div class="lab-plot"><svg viewBox="0 0 700 360" role="img" aria-label="从大云到小云 · 碎裂窗口"></svg><div style="display:flex;gap:10px;margin:16px 0"><button type="button" data-play aria-label="播放动画" title="播放动画" style="width:46px;height:46px;border:1px solid #7de0bd;border-radius:50%;background:#7de0bd;color:#10191d;font-size:19px">▶</button><button type="button" data-restart aria-label="重置动画" title="重置动画" style="width:46px;height:46px;border:1px solid #74878a;border-radius:50%;background:transparent;color:#eef4f5;font-size:24px">↺</button></div><div class="lab-result" aria-live="polite"></div></div><div class="lab-controls" style="border-left:0;padding-left:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 22px"><label class="lab-control">密度增幅的常用对数 <output data-out="logrho">4.4 </output><input data-param="logrho" data-unit="" aria-label="密度增幅的常用对数" type="range" min="0" max="8" step="0.02" value="4.4"></label><label class="lab-control">散热转弱时的对数密度增幅 <output data-out="knee">5 </output><input data-param="knee" data-unit="" aria-label="散热转弱时的对数密度增幅" type="range" min="2" max="6" step="0.1" value="5"></label></div></div><p class="caption" style="font-size:13px;line-height:1.8">曲线图两轴均为常用对数，质量用太阳单位。起始临界质量取 1000 M⊙，虚线前等温，之后取 γ = 5/3 的绝热路径。云团图标出临界质量曾降到 100 和 10 M⊙ 的阶段。图中保留已出现的层次，团块数只作示意。</p></div>
+
+<p>先比较曲线转弯前后的斜率。下降段对应等温收缩，密度增至 100 倍，临界质量就降到十分之一。转弯后，气体来不及散热，温度比密度的立方根增长得更快，临界质量又开始增大。两段相接的低谷给出了这条路径上最容易形成小碎块的阶段。是否真的分开，还要看云里有没有足够大的密度起伏。</p>
+<p>原书引用的一个模型把碎裂下限估为约 0.007 M⊙，而维持氢燃烧需要约 0.08 M⊙，后者约为前者的 11 倍。气体能单独坍缩，不代表最后一定能稳定烧氢。质量不足以持续烧氢的这类天体称为<strong>褐矮星</strong>（brown dwarf）。两个界限一个取决于散热和引力，另一个取决于中心能达到的温度。</p>
+<details>
+<summary>推导：小碎块要到多高的密度才变得不透明</summary>
+
+<p>用 R ∝ (M/ρ)<sup>1/3</sup> 消去半径，可得 τ ∝ κ<sub>g</sub>M<sup>1/3</sup>ρ<sup>2/3</sup>。取相同的不透明度和 τ = 1，立方后有 Mρ² 为常数。质量小到百分之一，所需密度就要增大到 10 倍。尘埃少时，辐射冷却变弱会让云偏热，较小的不透明度却让光子更容易逃出。两者对碎裂下限的影响方向相反。</p>
+
+</details>
+
+<p>阅读：§20.5–20.7，式 (20.15)–(20.18)、图 20.5–20.7。</p>
+</section>
+<section class="lesson-section" id="field"><div class="section-heading"><span class="section-number">06</span><h2>角动量、磁场与收缩方向</h2><button class="feedback-link" type="button" data-feedback="field" data-label="角动量、磁场与收缩方向">反馈</button></div><!-- 整体与局部；保角动量与磁通；半径减半；承接碎裂；冻结场极限。 -->
+
+<p>大云内部已经分出了小团块，整片云还会继续缩成一个天体吗？先跟着一团绕中心转动的气体，看它在靠近中心时转得有多快。若它没有把角动量传给外界，单位质量的角动量 R²ω 就不变。半径减半，角速度变成 4 倍，离心加速度 ω²R 增为 8 倍，引力加速度却只增为 4 倍。于是整体的收缩可能先受到阻碍，而绕各自中心转得较慢的小块仍能收缩。</p>
+<p>磁场也会改变收缩方向。在导电良好的气体里，磁力线随物质一起移动，称为<strong>磁通冻结</strong>（flux freezing）。垂直于磁场的截面积缩小，穿过它的磁通近似不变，场就会变强。</p>
+<div class="activity explorer v3lab" style="background:#10191d;border-radius:6px;border-top:3px solid #7de0bd" id="flux-freezing" data-lesson-activity="fluxFreezing"><div class="activity-head"><button class="feedback-link" data-feedback="flux-freezing" data-label="磁通冻结 · 沿场和横向压缩" type="button">反馈</button></div><h3>磁通冻结 · 沿场和横向压缩</h3><p class="prediction">两种压缩都能提高密度，磁场也都会变强吗？分别改变横向半径和沿场厚度，观察穿过截面的磁力线间距。</p><div class="lab-layout" style="display:block"><div class="lab-plot"><svg viewBox="0 0 700 360" role="img" aria-label="磁通冻结 · 沿场和横向压缩"></svg><div style="display:flex;gap:10px;margin:16px 0"><button type="button" data-play aria-label="播放动画" title="播放动画" style="width:46px;height:46px;border:1px solid #7de0bd;border-radius:50%;background:#7de0bd;color:#10191d;font-size:19px">▶</button><button type="button" data-restart aria-label="重置动画" title="重置动画" style="width:46px;height:46px;border:1px solid #74878a;border-radius:50%;background:transparent;color:#eef4f5;font-size:24px">↺</button></div><div class="lab-result" aria-live="polite"></div></div><div class="lab-controls" style="border-left:0;padding-left:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 22px"><label class="lab-control">沿场厚度缩短 <output data-out="squeeze">52 %</output><input data-param="squeeze" data-unit="%" aria-label="沿场厚度缩短（%）" type="range" min="0" max="85" step="0.5" value="52"></label><label class="lab-control">横向半径缩小 <output data-out="cross">25 %</output><input data-param="cross" data-unit="%" aria-label="横向半径缩小（%）" type="range" min="0" max="75" step="0.5" value="25"></label></div></div><p class="caption" style="font-size:13px;line-height:1.8">侧视图中磁场朝上，虚线为初始轮廓。沿磁场看去，截面上的点越密，场强越大。固定质量、磁通和磁场方向，假定云始终为均匀椭球。两幅图表示同一束磁通。</p></div>
+
+<p>沿磁场看，圆内的点数始终相同。这是因为磁通等于场强 B 乘以垂直于磁场的截面积。让横向半径减半，面积就剩四分之一，B 增为 4 倍。若只沿磁力线缩短，截面积没有变，B 也就不变。</p>
+<p>当磁场能有效抵抗横向压缩时，气体更容易沿场汇聚成扁平的盘。若冷气体和磁场耦合很弱，磁力线就可能相对气体滑动，这个估算也会失效。</p>
+<p>阅读：§20.6、§20.8。</p>
+</section>
+<section class="lesson-section" id="birth"><div class="section-heading"><span class="section-number">07</span><h2>原恒星、出生线与初始质量函数</h2><button class="feedback-link" type="button" data-feedback="birth" data-label="原恒星、出生线与初始质量函数">反馈</button></div><!-- 何时看见；中心先停与尘壳；光度比及收缩时间；太阳质量；接Hayashi并回星团；区分可见与形成。 -->
+
+<p>云的中心先变得致密。向内落的气体遇到已经减速的内层，形成冲击波，把运动能量变成热。等中心压强足以支撑上方物质，内部就先达到近似静力平衡。外围的气体此时还可能继续落入，这个正在长大的天体就是<strong>原恒星</strong>（protostar）。</p>
+<p>内部达到平衡并不意味着立刻停止收缩。随着辐射带走能量，原恒星还会缓慢缩小。对接近理想气体的平衡模型，释放的引力能约有一半变成内能，另一半要靠辐射散掉。例如释放 2 份引力能，约有 1 份能从表面离开。因此后续收缩有多快，也要看表面每秒能送走多少能量。</p>
+<p>沿<a href="v3-ch11.html#hayashi">Hayashi 线</a>比较不同质量的年轻恒星，把它们初次显露时的位置连起来，就得到赫罗图上的<strong>出生线</strong>（birth line）。按原书中的均匀模型，1 M⊙ 的星初次显露时光度约为 200 L⊙，而图 20.9 所示样本在这一质量附近约为 10<sup>0.9</sup> ≈ 8 L⊙。两者相差约 25 倍。一个重要原因是尘埃仍包着原恒星。等外壳散开，内部已经收缩了一段时间，光度也降低了。</p>
+<p>最后回到星群。<strong>初始质量函数</strong>（initial mass function）描述一批新生恒星在各个质量区间里的数目分布。若两个等宽区间各数到 50 颗和 5 颗星，数量比就是 10；若区间宽度不同，还得先除以各自的宽度。若要用可见星估计出生时的分布，还要考虑暗星漏检和大质量星寿命短的影响。</p>
+<p>一颗大质量星一旦照亮附近的云，就可能加热周围气体，让更多小块难以坍缩。反过来，哪些质量的星最先形成，又会影响后来的加热。教材把形成次序列为待检验的问题。要从这里推到整个星系的化学演化，还得把出生时各质量的星数，和<a href="v3-ch15.html#onion">大质量星抛出的元素</a>放在一起计算。</p>
+<p>阅读：§20.5、§20.9–20.12，图 20.8–20.9。</p>
+</section>
+<section class="lesson-section" id="exercises"><div class="section-heading"><span class="section-number">08</span><h2>习题</h2><button class="feedback-link" type="button" data-feedback="exercises" data-label="习题">反馈</button></div><div class="quiz-summary" role="status" aria-live="polite">全章已答 <span data-answered>0</span> 题 · 答对 <span data-correct>0</span> 题</div><div class="quiz-grid"><form class="quiz-card" id="q-young" data-question="q-young"><fieldset><legend><span class="eyebrow">01 / 单选</span>为什么同龄星群里既有寿命很短的亮星，又可能有尚未到达主序的小质量星？</legend><label class="option"><input type="radio" name="q-young" value="A" required><span>同龄星必须同时到达主序</span></label><label class="option"><input type="radio" name="q-young" value="B" required><span>大质量星仍很年轻，小质量星需要更久才能散掉收缩释放的能量</span></label><label class="option"><input type="radio" name="q-young" value="C" required><span>小质量星一定先耗尽了核心的氢</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-young" data-label="为什么同龄星群里既有寿命很短的亮星，又可能有尚未到达主序的小质量星？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#overview">回看相关概念 ↑</a></form><form class="quiz-card" id="q-threshold" data-question="q-threshold"><fieldset><legend><span class="eyebrow">02 / 单选</span>保持组成不变，温度增至 4 倍，密度增至 16 倍，Jeans 质量怎样变化？</legend><label class="option"><input type="radio" name="q-threshold" value="A" required><span>增至 2 倍</span></label><label class="option"><input type="radio" name="q-threshold" value="B" required><span>降至一半</span></label><label class="option"><input type="radio" name="q-threshold" value="C" required><span>不变</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-threshold" data-label="保持组成不变，温度增至 4 倍，密度增至 16 倍，Jeans 质量怎样变化？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#jeans">回看相关概念 ↑</a></form><form class="quiz-card" id="q-adiabatic" data-question="q-adiabatic"><fieldset><legend><span class="eyebrow">03 / 单选</span>固定质量和组成，若收缩中温度一直与密度的立方根成正比，最初略高于 Jeans 质量的云会怎样？</legend><label class="option"><input type="radio" name="q-adiabatic" value="A" required><span>立刻回到平衡线上</span></label><label class="option"><input type="radio" name="q-adiabatic" value="B" required><span>与临界质量的比值不断增大</span></label><label class="option"><input type="radio" name="q-adiabatic" value="C" required><span>保持原有的质量比</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-adiabatic" data-label="固定质量和组成，若收缩中温度一直与密度的立方根成正比，最初略高于 Jeans 质量的云会怎样？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#adiabat">回看相关概念 ↑</a></form><form class="quiz-card" id="q-loss" data-question="q-loss"><fieldset><legend><span class="eyebrow">04 / 单选</span>忽略外部加热，冷却时间只有膨胀时间的百分之一。最初一段时间，云的温度和密度怎样变化？</legend><label class="option"><input type="radio" name="q-loss" value="A" required><span>沿等温线迅速降低密度</span></label><label class="option"><input type="radio" name="q-loss" value="B" required><span>密度几乎不变，温度先降低</span></label><label class="option"><input type="radio" name="q-loss" value="C" required><span>严格沿绝热线走</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-loss" data-label="忽略外部加热，冷却时间只有膨胀时间的百分之一。最初一段时间，云的温度和密度怎样变化？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#times">回看相关概念 ↑</a></form><form class="quiz-card" id="q-opacity" data-question="q-opacity"><fieldset><legend><span class="eyebrow">05 / 单选</span>质量和单位质量不透明度不变，均匀球的半径缩为三分之一。原来沿直径的光学深度为 0.2，现在是多少？</legend><label class="option"><input type="radio" name="q-opacity" value="A" required><span>约 0.067</span></label><label class="option"><input type="radio" name="q-opacity" value="B" required><span>5.4</span></label><label class="option"><input type="radio" name="q-opacity" value="C" required><span>1.8</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-opacity" data-label="质量和单位质量不透明度不变，均匀球的半径缩为三分之一。原来沿直径的光学深度为 0.2，现在是多少？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#fragment">回看相关概念 ↑</a></form><form class="quiz-card" id="q-brown" data-question="q-brown"><fieldset><legend><span class="eyebrow">06 / 判断</span>只要一个碎块的质量超过教材模型的碎裂下限，它就一定能成为稳定烧氢的主序星。</legend><label class="option"><input type="radio" name="q-brown" value="T" required><span>正确</span></label><label class="option"><input type="radio" name="q-brown" value="F" required><span>错误</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-brown" data-label="只要一个碎块的质量超过教材模型的碎裂下限，它就一定能成为稳定烧氢的主序星。">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#fragment">回看相关概念 ↑</a></form><form class="quiz-card" id="q-flux" data-question="q-flux"><fieldset><legend><span class="eyebrow">07 / 单选</span>磁通冻结时，气体只沿磁力线收缩到原长度的一半，横截面积不变。场强怎样变化？</legend><label class="option"><input type="radio" name="q-flux" value="A" required><span>不变</span></label><label class="option"><input type="radio" name="q-flux" value="B" required><span>增为 2 倍</span></label><label class="option"><input type="radio" name="q-flux" value="C" required><span>增为 4 倍</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-flux" data-label="磁通冻结时，气体只沿磁力线收缩到原长度的一半，横截面积不变。场强怎样变化？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#field">回看相关概念 ↑</a></form><form class="quiz-card" id="q-birth" data-question="q-birth"><fieldset><legend><span class="eyebrow">08 / 单选</span>原恒星初次可见时，比均匀模型预言的同质量恒星暗。哪项观测最能支持尘埃遮挡造成的延迟？</legend><label class="option"><input type="radio" name="q-birth" value="A" required><span>只看见同一星团里的亮主序星</span></label><label class="option"><input type="radio" name="q-birth" value="B" required><span>可见光显露前，已经能在尘埃辐射中发现被包裹的热源</span></label><label class="option"><input type="radio" name="q-birth" value="C" required><span>可见后测得的光度低于原模型</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-birth" data-label="原恒星初次可见时，比均匀模型预言的同质量恒星暗。哪项观测最能支持尘埃遮挡造成的延迟？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#birth">回看相关概念 ↑</a></form><form class="quiz-card" id="q-bins" data-question="q-bins"><fieldset><legend><span class="eyebrow">09 / 单选</span>在一批新生恒星中，两个质量区间的宽度分别为 0.2 和 0.8 M⊙，各有 12 颗星。若没有漏检，按单位质量间隔计算，前一区间的平均星数是后者的多少倍？</legend><label class="option"><input type="radio" name="q-bins" value="A" required><span>1 倍</span></label><label class="option"><input type="radio" name="q-bins" value="B" required><span>0.25 倍</span></label><label class="option"><input type="radio" name="q-bins" value="C" required><span>4 倍</span></label></fieldset><div class="quiz-actions"><button class="primary" type="submit">检查答案</button><button class="feedback-link" type="button" data-feedback="q-bins" data-label="在一批新生恒星中，两个质量区间的宽度分别为 0.2 和 0.8 M⊙，各有 12 颗星。若没有漏检，按单位质量间隔计算，前一区间的平均星数是后者的多少倍？">反馈</button></div><div class="answer-note" aria-live="polite" hidden></div><a class="concept-link" href="#birth">回看相关概念 ↑</a></form></div><button type="button" class="secondary" data-reset-quiz>重新练习本课</button></section><footer class="sources"><h2>教材定位</h2><ul><li>Erika Böhm-Vitense，Introduction to Stellar Astrophysics，Vol. 3: Stellar Structure and Evolution（1992），Ch. 20 Star formation，§20.1–20.12。</li><li>《恒星天体物理学导论》第三卷现用中译本，第 20 章《恒星形成》，§20.1–20.12。</li></ul><a href="../volume3.html">返回第三卷目录 ↑</a></footer></main></div><button class="quiz-return" type="button" data-return-to-quiz hidden>返回课后题 ↓</button><button class="highlight-mode-toggle" type="button" data-highlight-mode-toggle hidden aria-label="退出连续高亮模式" title="退出连续高亮模式"><span aria-hidden="true">✎</span></button><dialog id="feedback-dialog"><div class="dialog-heading"><h2>课程反馈</h2><button type="button" data-close-feedback aria-label="关闭反馈">×</button></div><p data-feedback-context></p><p data-feedback-unavailable hidden>反馈问卷尚未开放。</p><div data-feedback-ready hidden><label>课程位置<textarea data-feedback-location readonly rows="3" aria-label="课程位置"></textarea></label><div class="dialog-actions"><button type="button" class="secondary" data-copy-location>复制位置</button><a class="primary" data-feedback-form-link target="_blank" rel="noopener noreferrer">填写飞书问卷</a></div><p class="caption">将课程位置粘贴到问卷，填写姓名和反馈后提交。</p></div><p data-feedback-status role="status"></p></dialog><script type="application/json" id="lesson-data">{"meta":{"id":"v3-ch20","version":"1.0.0","updated":"2026-12-28","title":"恒星形成：引力失稳、云的碎裂与原恒星","summary":"从一团冷气体出发，比较引力、压力和散热的快慢，追踪云中较小的团块怎样独立收缩，以及年轻恒星何时才会显露出来。","scope":"《恒星天体物理学导论》第三卷 · 第 20 章","demo":false,"study":true,"sources":["Erika Böhm-Vitense，Introduction to Stellar Astrophysics，Vol. 3: Stellar Structure and Evolution（1992），Ch. 20 Star formation，§20.1–20.12。","《恒星天体物理学导论》第三卷现用中译本，第 20 章《恒星形成》，§20.1–20.12。"]},"quizzes":[{"id":"q-young","type":"choice","concept":"overview","question":"为什么同龄星群里既有寿命很短的亮星，又可能有尚未到达主序的小质量星？","options":[{"id":"A","text":"同龄星必须同时到达主序"},{"id":"B","text":"大质量星仍很年轻，小质量星需要更久才能散掉收缩释放的能量"},{"id":"C","text":"小质量星一定先耗尽了核心的氢"}],"answer":"B","explanation":"先用寿命很短的亮星估计星群年龄的上限。小质量星散热慢，经过同样长的时间，可能还没收缩到主序。A 把共同出生当成同步演化，C 则把主序前和主序后混淆了。","explanationHTML":"先用寿命很短的亮星估计星群年龄的上限。小质量星散热慢，经过同样长的时间，可能还没收缩到主序。A 把共同出生当成同步演化，C 则把主序前和主序后混淆了。"},{"id":"q-threshold","type":"choice","concept":"jeans","question":"保持组成不变，温度增至 4 倍，密度增至 16 倍，Jeans 质量怎样变化？","options":[{"id":"A","text":"增至 2 倍"},{"id":"B","text":"降至一半"},{"id":"C","text":"不变"}],"answer":"A","explanation":"先算温度这一项。4 乘根号 4 得到 8，再除以根号 16，最后是 2 倍。B 颠倒了两项的作用；C 虽然考虑了升温与增密的作用相反，却把温度的 3/2 次方写成了一次方。","explanationHTML":"先算温度这一项。4 乘根号 4 得到 8，再除以根号 16，最后是 2 倍。B 颠倒了两项的作用；C 虽然考虑了升温与增密的作用相反，却把温度的 3/2 次方写成了一次方。"},{"id":"q-adiabatic","type":"choice","concept":"adiabat","question":"固定质量和组成，若收缩中温度一直与密度的立方根成正比，最初略高于 Jeans 质量的云会怎样？","options":[{"id":"A","text":"立刻回到平衡线上"},{"id":"B","text":"与临界质量的比值不断增大"},{"id":"C","text":"保持原有的质量比"}],"answer":"C","explanation":"把温度与密度的关系代入临界质量公式，分子和分母都随密度的平方根增长。两者约掉，所以临界质量不变。A 把平行当作重合，B 则只考虑了密度升高，忽略了气体也在升温。","explanationHTML":"把温度与密度的关系代入临界质量公式，分子和分母都随密度的平方根增长。两者约掉，所以临界质量不变。A 把平行当作重合，B 则只考虑了密度升高，忽略了气体也在升温。"},{"id":"q-loss","type":"choice","concept":"times","question":"忽略外部加热，冷却时间只有膨胀时间的百分之一。最初一段时间，云的温度和密度怎样变化？","options":[{"id":"A","text":"沿等温线迅速降低密度"},{"id":"B","text":"密度几乎不变，温度先降低"},{"id":"C","text":"严格沿绝热线走"}],"answer":"B","explanation":"先比较气体改变温度和改变大小所需的时间。热量很快就能散掉，云还来不及明显膨胀。A 把两个时间的长短看反了，C 则要求气体来不及交换热量，恰好与题设相反。","explanationHTML":"先比较气体改变温度和改变大小所需的时间。热量很快就能散掉，云还来不及明显膨胀。A 把两个时间的长短看反了，C 则要求气体来不及交换热量，恰好与题设相反。"},{"id":"q-opacity","type":"choice","concept":"fragment","question":"质量和单位质量不透明度不变，均匀球的半径缩为三分之一。原来沿直径的光学深度为 0.2，现在是多少？","options":[{"id":"A","text":"约 0.067"},{"id":"B","text":"5.4"},{"id":"C","text":"1.8"}],"answer":"C","explanation":"先看同样多的气体占了多大的体积。半径缩为三分之一，体积就缩为二十七分之一。光走的路缩短到三分之一，密度却增至 27 倍。光学深度变为 9 倍，即 1.8。A 只改了路程，B 只改了密度。","explanationHTML":"先看同样多的气体占了多大的体积。半径缩为三分之一，体积就缩为二十七分之一。光走的路缩短到三分之一，密度却增至 27 倍。光学深度变为 9 倍，即 1.8。A 只改了路程，B 只改了密度。"},{"id":"q-brown","type":"truefalse","concept":"fragment","question":"只要一个碎块的质量超过教材模型的碎裂下限，它就一定能成为稳定烧氢的主序星。","options":[{"id":"T","text":"正确"},{"id":"F","text":"错误"}],"answer":"F","explanation":"该说法不成立。能分出一个小团块，要看引力与散热；能持续烧氢，还要看中心温度。比如 0.02 M⊙ 介于书中两种下限之间，越过前一道并不保证越过后一道。","explanationHTML":"该说法不成立。能分出一个小团块，要看引力与散热；能持续烧氢，还要看中心温度。比如 0.02 M⊙ 介于书中两种下限之间，越过前一道并不保证越过后一道。"},{"id":"q-flux","type":"choice","concept":"field","question":"磁通冻结时，气体只沿磁力线收缩到原长度的一半，横截面积不变。场强怎样变化？","options":[{"id":"A","text":"不变"},{"id":"B","text":"增为 2 倍"},{"id":"C","text":"增为 4 倍"}],"answer":"A","explanation":"先沿磁场方向看过去。穿过同一个横截面的磁通没有改变，面积也不变，所以场强不变。B 算的是体积减半后密度的变化，C 则误以为垂直于磁场的半径也减半。","explanationHTML":"先沿磁场方向看过去。穿过同一个横截面的磁通没有改变，面积也不变，所以场强不变。B 算的是体积减半后密度的变化，C 则误以为垂直于磁场的半径也减半。"},{"id":"q-birth","type":"choice","concept":"birth","question":"原恒星初次可见时，比均匀模型预言的同质量恒星暗。哪项观测最能支持尘埃遮挡造成的延迟？","options":[{"id":"A","text":"只看见同一星团里的亮主序星"},{"id":"B","text":"可见光显露前，已经能在尘埃辐射中发现被包裹的热源"},{"id":"C","text":"可见后测得的光度低于原模型"}],"answer":"B","explanation":"要检验延迟，关键是找到显露之前已经存在的热源。尘埃能吸收内部辐射并向外发出红外辐射，因此 B 提供了独立线索。A 只给出星群背景，C 重复了原来需要解释的现象。","explanationHTML":"要检验延迟，关键是找到显露之前已经存在的热源。尘埃能吸收内部辐射并向外发出红外辐射，因此 B 提供了独立线索。A 只给出星群背景，C 重复了原来需要解释的现象。"},{"id":"q-bins","type":"choice","concept":"birth","question":"在一批新生恒星中，两个质量区间的宽度分别为 0.2 和 0.8 M⊙，各有 12 颗星。若没有漏检，按单位质量间隔计算，前一区间的平均星数是后者的多少倍？","options":[{"id":"A","text":"1 倍"},{"id":"B","text":"0.25 倍"},{"id":"C","text":"4 倍"}],"answer":"C","explanation":"先把两个区间换成同样的宽度再比。每个太阳质量对应的星数分别为 12/0.2 = 60 和 12/0.8 = 15，前者是后者的 4 倍。A 比的是总数，B 直接比较了宽度，忽略了同样多的星在窄区间里更集中。","explanationHTML":"先把两个区间换成同样的宽度再比。每个太阳质量对应的星数分别为 12/0.2 = 60 和 12/0.8 = 15，前者是后者的 4 倍。A 比的是总数，B 直接比较了宽度，忽略了同样多的星在窄区间里更集中。"}],"quizHash":"71d9c050d63647c5b2c5d731a5d7152434728a7b8a6118982100a5594741feb0","sourceHash":"a36a1de8feb418c2d0071e4fbde335249e567f2a22cd92ca4ea6b8faabede2b6","feedback":{"formUrl":"https://my.feishu.cn/share/base/shrcnhEk40rTBSe799VcT9i4z8d"}}</script><script>(()=>{
+'use strict';
+const data=JSON.parse(document.getElementById('lesson-data').textContent);
+const storageKey=`stellar:${data.meta.id}:${data.meta.version}:${data.quizHash}`;
+let answers={};
+try{const stored=JSON.parse(localStorage.getItem(storageKey)||'{}');if(stored&&typeof stored==='object'&&!Array.isArray(stored))answers=stored;}catch{}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(answers));}catch{}}
+function stats(){let done=0,correct=0;for(const q of data.quizzes){if(q.options.some(o=>o.id===answers[q.id])){done++;if(answers[q.id]===q.answer)correct++;}}for(const el of document.querySelectorAll('[data-answered]'))el.textContent=done;for(const el of document.querySelectorAll('[data-correct]'))el.textContent=correct;}
+function showAnswer(form,q,value){const note=form.querySelector('.answer-note');const right=value===q.answer;note.hidden=false;note.classList.toggle('wrong',!right);note.replaceChildren();const verdict=document.createElement('strong');verdict.textContent=right?'✓ 回答正确。':'✗ 回答有误。';note.append(verdict,document.createTextNode(' '));const explanation=document.createElement('span');explanation.innerHTML=q.explanationHTML;note.append(explanation);}
+for(const q of data.quizzes){const form=document.getElementById(q.id);const value=answers[q.id];if(q.options.some(o=>o.id===value)){form.querySelector(`input[value="${value}"]`).checked=true;showAnswer(form,q,value);}form.addEventListener('submit',event=>{event.preventDefault();const value=new FormData(form).get(q.id);if(!q.options.some(o=>o.id===value))return;answers[q.id]=value;save();showAnswer(form,q,value);stats();});form.addEventListener('change',()=>{delete answers[q.id];form.querySelector('.answer-note').hidden=true;save();stats();});}
+stats();
+for(const reset of document.querySelectorAll('[data-reset-quiz]'))reset.addEventListener('click',()=>{answers={};save();for(const form of document.querySelectorAll('[data-question]')){form.reset();form.querySelector('.answer-note').hidden=true;}stats();});
+const highlightTools=document.querySelector('.highlight-tools');
+if(highlightTools){
+ const highlightKey=`stellar:highlights:${data.meta.id}`;
+ const coarsePointer=window.matchMedia?.('(pointer: coarse)')?.matches;
+ const addHighlight=highlightTools.querySelector('[data-highlight-add]');
+ const removeHighlight=highlightTools.querySelector('[data-highlight-remove]');
+ const clearHighlights=highlightTools.querySelector('[data-highlight-clear]');
+ const exportHighlights=highlightTools.querySelector('[data-highlight-export]');
+ const pdfExport=highlightTools.querySelector('[data-pdf-export]');
+ const importHighlights=highlightTools.querySelector('[data-highlight-import]');
+ const highlightStatus=highlightTools.querySelector('[data-highlight-status]');
+ const helpToggle=highlightTools.querySelector('[data-highlight-help-toggle]');
+ const helpPanel=highlightTools.querySelector('[data-highlight-help]');
+ const highlightModeToggle=document.querySelector('[data-highlight-mode-toggle]');
+ const blockSelector='p,li,blockquote,td';
+ const excludedSelector='math,a,code,pre,.activity,.quiz-card,.section-heading,.sources';
+ const maxHighlights=500;
+ let storageAvailable=true;
+ let pendingRange=null;
+ let markingMode=false;
+ let autoHighlightTimer=0;
+ let highlightState={schema:1,lessonId:data.meta.id,version:data.meta.version,sourceHash:data.sourceHash,items:[]};
+ function cleanHighlight(item){
+  if(!item||typeof item!=='object'||typeof item.id!=='string'||typeof item.sectionId!=='string'||typeof item.quote!=='string')return null;
+  if(!item.quote.trim()||item.quote.length>10000)return null;
+  return {id:item.id.slice(0,100),sectionId:item.sectionId.slice(0,200),quote:item.quote,blockText:typeof item.blockText==='string'?item.blockText.slice(0,30000):'',start:Number.isInteger(item.start)?item.start:null,end:Number.isInteger(item.end)?item.end:null,prefix:typeof item.prefix==='string'?item.prefix.slice(-160):'',suffix:typeof item.suffix==='string'?item.suffix.slice(0,160):'',version:typeof item.version==='string'?item.version:'',sourceHash:typeof item.sourceHash==='string'?item.sourceHash:'',createdAt:typeof item.createdAt==='string'?item.createdAt:new Date().toISOString(),status:'stale'};
+ }
+ try{
+  const stored=JSON.parse(localStorage.getItem(highlightKey)||'null');
+  const items=Array.isArray(stored)?stored:stored?.lessonId===data.meta.id?stored.items:[];
+  if(Array.isArray(items))highlightState.items=items.map(cleanHighlight).filter(Boolean).slice(0,maxHighlights);
+ }catch{storageAvailable=false;}
+ function saveHighlights(){
+  try{localStorage.setItem(highlightKey,JSON.stringify(highlightState));return true;}
+  catch{storageAvailable=false;return false;}
+ }
+ function nodeElement(node){return node?.nodeType===Node.ELEMENT_NODE?node:node?.parentElement;}
+ function blockFor(node){
+  const block=nodeElement(node)?.closest(blockSelector);
+  return block&&!block.closest(excludedSelector)&&block.closest('.lesson-section')?block:null;
+ }
+ function intersects(range,node){try{return range.intersectsNode(node);}catch{return false;}}
+ function marksFor(range){
+  if(!range)return[];
+  const ids=new Set();
+  for(const mark of document.querySelectorAll('mark.stellar-highlight[data-highlight-id]'))if(intersects(range,mark))ids.add(mark.dataset.highlightId);
+  return [...ids];
+ }
+ function selectionInfo(range){
+  if(!range||range.collapsed)return null;
+  const first=blockFor(range.startContainer),last=blockFor(range.endContainer);
+  if(!first||!last||!range.toString().trim())return null;
+  const section=first.closest('.lesson-section');
+  if(last.closest('.lesson-section')!==section)return null;
+  // Keep each paragraph independently anchored in the existing backup format.
+  // Reject mixed selections in full: never silently skip a formula or control.
+  for(const node of section.querySelectorAll(excludedSelector+',h1,h2,h3,summary,button,input,select,textarea,svg,img'))if(intersects(range,node))return null;
+  if(first===last)return {parts:[{block:first,range}]};
+  if(first.tagName!=='P'||last.tagName!=='P')return null;
+  const blocks=[...section.querySelectorAll('p')].filter(block=>intersects(range,block));
+  const parts=[];
+  for(const block of blocks){
+   if(block.closest(excludedSelector))return null;
+   const part=document.createRange();part.selectNodeContents(block);
+   if(block===first)part.setStart(range.startContainer,range.startOffset);
+   if(block===last)part.setEnd(range.endContainer,range.endOffset);
+   if(part.toString().trim())parts.push({block,range:part});
+  }
+  // Between paragraph endpoints there may also be a list or a quotation.
+  for(const node of section.querySelectorAll('li,blockquote,td'))if(intersects(range,node))return null;
+  return parts.length?{parts}:null;
+ }
+ function boundaryOffset(block,container,offset){
+  const before=document.createRange();
+  before.selectNodeContents(block);
+  try{before.setEnd(container,offset);return before.toString().length;}catch{return -1;}
+ }
+ function makeHighlight(info){
+  const {block,range}=info,start=boundaryOffset(block,range.startContainer,range.startOffset),end=boundaryOffset(block,range.endContainer,range.endOffset),blockText=block.textContent||'',quote=blockText.slice(start,end);
+  if(start<0||end<=start||!quote.trim())return null;
+  const section=block.closest('.lesson-section');
+  return {id:typeof crypto?.randomUUID==='function'?crypto.randomUUID():`h-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`,sectionId:section.id,quote,blockText,start,end,prefix:blockText.slice(Math.max(0,start-160),start),suffix:blockText.slice(end,end+160),version:data.meta.version,sourceHash:data.sourceHash,createdAt:new Date().toISOString(),status:'active'};
+ }
+ function selectableTextNodes(block){
+  const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+  const nodes=[];let node;
+  while(node=walker.nextNode())nodes.push(node);
+  return nodes;
+ }
+ function wrapOffsets(block,start,end,id){
+  const nodes=selectableTextNodes(block),ranges=[];
+  let cursor=0;
+  for(const node of nodes){
+   const length=node.nodeValue.length,nodeStart=cursor,nodeEnd=cursor+length;cursor=nodeEnd;
+   const localStart=Math.max(start-nodeStart,0),localEnd=Math.min(end-nodeStart,length);
+   if(localEnd<=localStart||node.parentElement?.closest('mark,a,code,pre,math'))continue;
+   ranges.push({node,localStart,localEnd});
+  }
+  if(!ranges.length)return false;
+  for(let i=ranges.length-1;i>=0;i--){
+   const part=ranges[i],range=document.createRange();range.setStart(part.node,part.localStart);range.setEnd(part.node,part.localEnd);
+   const mark=document.createElement('mark');mark.className='stellar-highlight';mark.dataset.highlightId=id;mark.title='选择后可取消高亮';
+   mark.append(range.extractContents());range.insertNode(mark);
+  }
+  return true;
+ }
+ function unwrapHighlight(id){
+  for(const mark of [...document.querySelectorAll('mark.stellar-highlight[data-highlight-id]')].filter(mark=>mark.dataset.highlightId===id))mark.replaceWith(...mark.childNodes);
+ }
+ function clearRenderedHighlights(){for(const mark of [...document.querySelectorAll('mark.stellar-highlight')])mark.replaceWith(...mark.childNodes);}
+ function findPositions(text,quote){
+  const positions=[];let from=0;
+  while(quote&&from<=text.length){const position=text.indexOf(quote,from);if(position<0)break;positions.push(position);from=position+Math.max(quote.length,1);}
+  return positions;
+ }
+ function contextMatches(text,start,item){
+  return (!item.prefix||text.slice(Math.max(0,start-item.prefix.length),start).endsWith(item.prefix))&&(!item.suffix||text.slice(start+item.quote.length,start+item.quote.length+item.suffix.length).startsWith(item.suffix));
+ }
+ function locateHighlight(item){
+  const section=document.getElementById(item.sectionId);if(!section)return null;
+  let blocks=[...section.querySelectorAll(blockSelector)].filter(block=>!block.closest(excludedSelector));
+  const exact=item.blockText?blocks.filter(block=>block.textContent===item.blockText):[];
+  if(exact.length)blocks=exact;
+  const matches=[];
+  for(const block of blocks){
+   const text=block.textContent||'',positions=findPositions(text,item.quote);
+   for(const start of positions)if(contextMatches(text,start,item))matches.push({block,start,end:start+item.quote.length});
+  }
+  if(matches.length===1)return matches[0];
+  if(Number.isInteger(item.start)&&Number.isInteger(item.end)){
+   const exactPosition=matches.find(match=>match.start===item.start&&match.end===item.end);
+   if(exactPosition)return exactPosition;
+  }
+  return null;
+ }
+ function restoreHighlights(){
+  clearRenderedHighlights();
+  const applied=[];
+  for(const item of highlightState.items){
+   const match=locateHighlight(item);
+   const overlaps=match&&applied.some(previous=>previous.block===match.block&&match.start<previous.end&&previous.start<match.end);
+   if(!match||overlaps||!wrapOffsets(match.block,match.start,match.end,item.id)){item.status='stale';continue;}
+   item.status='active';item.version=data.meta.version;item.sourceHash=data.sourceHash;applied.push(match);
+  }
+  highlightState.version=data.meta.version;highlightState.sourceHash=data.sourceHash;saveHighlights();refreshHighlightUI();
+ }
+ function cancelAutoHighlight(){if(autoHighlightTimer){window.clearTimeout(autoHighlightTimer);autoHighlightTimer=0;}}
+ function setMarkingMode(active){
+  markingMode=active;
+  document.body.classList.toggle('highlight-mode-active',active);
+  if(highlightModeToggle){
+   highlightModeToggle.hidden=!active;
+   highlightModeToggle.setAttribute('aria-pressed',String(active));
+   highlightModeToggle.setAttribute('aria-label',active?'退出连续高亮模式':'进入连续高亮模式');
+   highlightModeToggle.title=active?'退出连续高亮模式':'进入连续高亮模式';
+  }
+  const label=coarsePointer?'高亮选中文字':active?'退出连续高亮模式':'进入连续高亮模式';
+  addHighlight.setAttribute('aria-label',label);
+  addHighlight.title=label;
+  refreshHighlightUI();
+ }
+ function refreshHighlightUI(){
+  const active=highlightState.items.filter(item=>item.status==='active').length,stale=highlightState.items.filter(item=>item.status==='stale').length;
+  clearHighlights.disabled=highlightState.items.length===0;
+  if(!storageAvailable){highlightStatus.textContent='本机保存不可用。';return;}
+  const modeText=markingMode?'；连续高亮已开启':'';
+  highlightStatus.textContent=active||stale?`已保存 ${active} 条高亮${stale?`；${stale} 条位置待核实`:''}${modeText}`:(markingMode?'连续高亮已开启':'暂无高亮');
+ }
+ function updateHighlightSelection(){
+  const range=pendingRange,info=selectionInfo(range),ids=marksFor(range);
+  addHighlight.disabled=false;
+  removeHighlight.hidden=ids.length===0;
+  removeHighlight.disabled=ids.length===0;
+  refreshHighlightUI();
+  if(range&&!range.collapsed&&!info&&!ids.length&&blockFor(range.startContainer))highlightStatus.textContent='请选择同一小节内的普通正文段落，避开公式、链接、代码和交互区域。';
+ }
+ function clearSelection(){cancelAutoHighlight();window.getSelection()?.removeAllRanges();pendingRange=null;updateHighlightSelection();}
+ function applyPendingHighlight(){
+  const info=selectionInfo(pendingRange),ids=marksFor(pendingRange);if(!info||ids.length)return false;
+  const items=info.parts.map(makeHighlight);
+  if(items.some(item=>!item||item.quote.length>10000||item.blockText.length>30000)){
+   highlightStatus.textContent='选中文字过长，请缩小选区后重试。';return false;
+  }
+  if(highlightState.items.length+items.length>maxHighlights){
+   highlightStatus.textContent='本课高亮最多保存 500 条，请先导出备份并取消部分高亮，再重试。';return false;
+  }
+  for(let i=0;i<items.length;i++)if(!wrapOffsets(info.parts[i].block,items[i].start,items[i].end,items[i].id)){
+   for(const item of items)unwrapHighlight(item.id);
+   highlightStatus.textContent='本次高亮未保存，请重新选择后重试。';return false;
+  }
+  highlightState.items.push(...items);
+  saveHighlights();clearSelection();refreshHighlightUI();return true;
+ }
+ function queueAutoHighlight(){
+  cancelAutoHighlight();if(!markingMode||coarsePointer)return;
+  autoHighlightTimer=window.setTimeout(()=>{
+   autoHighlightTimer=0;
+   if(markingMode)applyPendingHighlight();
+  },420);
+ }
+ document.addEventListener('selectionchange',()=>{
+  const selection=window.getSelection(),range=selection?.rangeCount?selection.getRangeAt(0):null;
+  if(range&&!range.collapsed){pendingRange=range.cloneRange();queueAutoHighlight();}
+  else {cancelAutoHighlight();if(!highlightTools.contains(document.activeElement))pendingRange=null;}
+  updateHighlightSelection();
+  scheduleBubbleUpdate();
+ });
+ for(const button of [addHighlight,removeHighlight,clearHighlights,exportHighlights,pdfExport,helpToggle])button.addEventListener('pointerdown',event=>event.preventDefault());
+ highlightModeToggle?.addEventListener('pointerdown',event=>event.preventDefault());
+ addHighlight.addEventListener('click',()=>{
+  if(coarsePointer){applyPendingHighlight();return;}
+  if(markingMode){setMarkingMode(false);clearSelection();return;}
+  setMarkingMode(true);
+  applyPendingHighlight();
+ });
+ highlightModeToggle?.addEventListener('click',()=>{setMarkingMode(false);clearSelection();});
+ function cancelHighlightIds(ids){
+  for(const id of ids){unwrapHighlight(id);highlightState.items=highlightState.items.filter(item=>item.id!==id);}
+  saveHighlights();clearSelection();refreshHighlightUI();
+ }
+ removeHighlight.addEventListener('click',()=>cancelHighlightIds(marksFor(pendingRange)));
+ let clearArmed=false,clearTimer=0;
+ function disarmClear(){if(!clearArmed)return;clearArmed=false;window.clearTimeout(clearTimer);clearTimer=0;clearHighlights.textContent='清空高亮';clearHighlights.removeAttribute('data-clear-armed');}
+ clearHighlights.addEventListener('click',()=>{
+  if(!clearArmed){clearArmed=true;clearHighlights.textContent='确认清空？';clearHighlights.setAttribute('data-clear-armed','');clearTimer=window.setTimeout(disarmClear,4000);return;}
+  disarmClear();clearRenderedHighlights();highlightState.items=[];saveHighlights();clearSelection();refreshHighlightUI();
+ });
+ exportHighlights.addEventListener('click',()=>{
+  const payload={schema:1,lessonId:data.meta.id,title:data.meta.title,version:data.meta.version,sourceHash:data.sourceHash,items:highlightState.items.map(({status,...item})=>item)};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'})),link=document.createElement('a');
+  link.href=url;link.download=`${data.meta.id}-highlights.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),0);
+ });
+ function pdfFilename(){
+  const chapter=data.meta.id.match(/(?:^|-)ch(\d+)$/i)?.[1],now=new Date(),pad=value=>String(value).padStart(2,'0');
+  const stamp=`${now.getFullYear()}${pad(now.getMonth()+1)}${pad(now.getDate())}-${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
+  const name=`第${chapter?Number(chapter):''}章_${data.meta.title}_${stamp}`;
+  return name.replace(/[\\/:*?"<>|]/g,'_').replace(/\s+/g,' ').trim();
+ }
+ pdfExport.addEventListener('click',()=>{
+  cancelAutoHighlight();
+  hideHighlightBubble();
+  const details=[...document.querySelectorAll('details')],states=details.map(detail=>detail.open),oldTitle=document.title,name=pdfFilename();
+  details.forEach(detail=>{detail.open=true;});
+  document.title=name;
+  highlightStatus.textContent=`已准备 ${name}.pdf；请在打印窗口选择“另存为 PDF”。`;
+  const restore=()=>{
+   details.forEach((detail,index)=>{detail.open=states[index];});
+   document.title=oldTitle;refreshHighlightUI();window.removeEventListener('afterprint',restore);
+  };
+  window.addEventListener('afterprint',restore,{once:true});
+  window.print();
+ });
+ importHighlights.addEventListener('change',async()=>{
+  const file=importHighlights.files?.[0];importHighlights.value='';if(!file)return;
+  try{
+   const payload=JSON.parse(await file.text());
+   if(payload?.lessonId!==data.meta.id||!Array.isArray(payload.items))throw Error('课程不匹配或文件格式不正确');
+   const merged=new Map(highlightState.items.map(item=>[item.id,item]));
+   for(const item of payload.items.map(cleanHighlight).filter(Boolean))merged.set(item.id,item);
+   highlightState.items=[...merged.values()].slice(-maxHighlights);restoreHighlights();
+  }catch(error){highlightStatus.textContent=`导入失败：${error.message}`;}
+ });
+ const highlightBubble=document.createElement('div');
+ highlightBubble.className='highlight-bubble';
+ highlightBubble.setAttribute('data-highlight-bubble','');
+ highlightBubble.hidden=true;
+ const bubbleAdd=document.createElement('button');
+ bubbleAdd.type='button';
+ bubbleAdd.textContent='高亮';
+ bubbleAdd.setAttribute('aria-label','高亮选中文字');
+ bubbleAdd.setAttribute('data-highlight-bubble-add','');
+ const bubbleButton=document.createElement('button');
+ bubbleButton.type='button';
+ bubbleButton.textContent='取消高亮';
+ bubbleButton.setAttribute('aria-label','取消选中的高亮');
+ bubbleButton.setAttribute('data-highlight-bubble-remove','');
+ highlightBubble.append(bubbleAdd,bubbleButton);
+ document.body.append(highlightBubble);
+ let bubbleIds=[],bubbleTimer=0;
+ function hideHighlightBubble(){window.clearTimeout(bubbleTimer);bubbleTimer=0;bubbleIds=[];highlightBubble.hidden=true;}
+ function showHighlightBubble(ids,rect,anchor,addable){
+  bubbleIds=ids;
+  bubbleAdd.hidden=!addable;
+  bubbleButton.hidden=ids.length===0;
+  highlightBubble.hidden=false;
+  const width=highlightBubble.offsetWidth||180,height=highlightBubble.offsetHeight||40;
+  let x,y;
+  if(coarsePointer){
+   x=(anchor?.x??rect.left+rect.width/2)-width/2;
+   y=rect.bottom+8;
+   if(y+height>window.innerHeight-8)y=rect.top-height-56;
+  }else if(anchor){
+   x=anchor.x-width-6;y=anchor.y-height-6;
+  }else{
+   x=rect.left+rect.width/2-width/2;
+   y=rect.top-height-8;
+   if(y<8)y=rect.bottom+8;
+  }
+  y=Math.max(8,Math.min(y,Math.max(8,window.innerHeight-height-8)));
+  x=Math.max(8,Math.min(x,Math.max(8,window.innerWidth-width-8)));
+  highlightBubble.style.left=Math.round(x)+'px';highlightBubble.style.top=Math.round(y)+'px';
+ }
+ let pointerAnchor=null;
+ document.addEventListener('pointerup',event=>{if(event.pointerType!=='touch')pointerAnchor={x:event.clientX,y:event.clientY};},true);
+ function scheduleBubbleUpdate(){
+  window.clearTimeout(bubbleTimer);
+  bubbleTimer=window.setTimeout(()=>{
+   bubbleTimer=0;
+   const range=pendingRange;
+   const ids=range&&!range.collapsed?marksFor(range):[];
+   const info=ids.length?null:selectionInfo(range);
+   const addable=!!info&&!markingMode;
+   if(ids.length||addable)showHighlightBubble(ids,range.getBoundingClientRect(),coarsePointer?null:pointerAnchor,addable);
+   else hideHighlightBubble();
+  },280);
+ }
+ bubbleAdd.addEventListener('pointerdown',event=>event.preventDefault());
+ bubbleAdd.addEventListener('click',()=>{hideHighlightBubble();applyPendingHighlight();});
+ bubbleButton.addEventListener('pointerdown',event=>event.preventDefault());
+ bubbleButton.addEventListener('click',()=>{const ids=bubbleIds;hideHighlightBubble();cancelHighlightIds(ids);});
+ document.addEventListener('contextmenu',event=>{
+  const mark=event.target?.closest?.('mark.stellar-highlight[data-highlight-id]');
+  if(!mark)return;
+  event.preventDefault();
+  const range=document.createRange();range.selectNodeContents(mark);
+  pendingRange=range;
+  const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+  updateHighlightSelection();
+  showHighlightBubble([mark.dataset.highlightId],mark.getBoundingClientRect(),{x:event.clientX,y:event.clientY});
+ });
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'){hideHighlightBubble();hideHelpPanel();disarmClear();}});
+ window.addEventListener('scroll',hideHighlightBubble,{passive:true,capture:true});
+ window.addEventListener('resize',hideHighlightBubble,{passive:true});
+ function hideHelpPanel(){if(helpPanel.hidden)return;helpPanel.hidden=true;helpToggle.setAttribute('aria-expanded','false');}
+ helpToggle.addEventListener('click',()=>{helpPanel.hidden=!helpPanel.hidden;helpToggle.setAttribute('aria-expanded',String(!helpPanel.hidden));});
+ document.addEventListener('click',event=>{if(!helpPanel.hidden&&!highlightTools.contains(event.target))hideHelpPanel();});
+ setMarkingMode(false);
+ restoreHighlights();
+}
+const quizReturn=document.querySelector('[data-return-to-quiz]');
+let reviewForm=null;
+const visibleQuestions=new Set();
+function updateQuizReturn(){quizReturn.hidden=!reviewForm||visibleQuestions.has(reviewForm);}
+const quizObserver=new IntersectionObserver(entries=>{
+ for(const entry of entries){if(entry.isIntersecting)visibleQuestions.add(entry.target);else visibleQuestions.delete(entry.target);}
+ updateQuizReturn();
+});
+for(const form of document.querySelectorAll('[data-question]'))quizObserver.observe(form);
+for(const [index,link] of [...document.querySelectorAll('.concept-link')].entries())link.addEventListener('click',event=>{
+ if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ reviewForm=link.closest('[data-question]');
+ quizReturn.textContent=`返回课后题 · 第 ${index+1} 题 ↓`;
+ updateQuizReturn();
+});
+quizReturn.addEventListener('click',()=>{
+ if(!reviewForm)return;
+ const form=reviewForm;
+ reviewForm=null;updateQuizReturn();
+ // Replace the concept anchor so reload stays at the question and Back still works.
+ history.replaceState(history.state,'','#'+form.id);
+ form.setAttribute('tabindex','-1');
+ form.focus({preventScroll:true});
+ form.scrollIntoView({block:'start'});
+});
+for(const activity of document.querySelectorAll('[data-parallax]')){const slider=activity.querySelector('input');function update(){const d=Number(slider.value),p=1/d,x=350+Math.log(d)*65;activity.querySelector('[data-distance]').textContent=d;activity.querySelector('[data-parallax-value]').textContent=p.toFixed(3)+'″';activity.querySelector('[data-full-angle]').textContent=(2*p).toFixed(3)+'″';activity.querySelector('[data-star]').setAttribute('cx',x);activity.querySelector('[data-star-label]').setAttribute('x',x-14);for(const ray of activity.querySelectorAll('[data-ray]'))ray.setAttribute('x2',x);}slider.addEventListener('input',update);update();}
+const dialog=document.getElementById('feedback-dialog');let opener=null;
+for(const button of document.querySelectorAll('[data-feedback]'))button.addEventListener('click',()=>{
+ opener=button;const target=button.dataset.feedback,label=button.dataset.label;
+ dialog.querySelector('[data-feedback-context]').textContent=label;
+ dialog.querySelector('[data-feedback-status]').textContent='';
+ const location=dialog.querySelector('[data-feedback-location]');
+ location.value=`${data.meta.scope} | ${data.meta.id} | 更新于 ${data.meta.updated||"未标注"} | ${target}\n${label}\n内容指纹：${data.sourceHash}`;
+ const url=data.feedback?.formUrl;dialog.querySelector('[data-feedback-ready]').hidden=!url;dialog.querySelector('[data-feedback-unavailable]').hidden=!!url;
+ const link=dialog.querySelector('[data-feedback-form-link]');if(url)link.href=url;else link.removeAttribute('href');
+ dialog.showModal();
+});
+ dialog.querySelector('[data-close-feedback]').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>opener?.focus());
+ dialog.querySelector('[data-copy-location]').addEventListener('click',async()=>{const location=dialog.querySelector('[data-feedback-location]');try{await navigator.clipboard.writeText(location.value);dialog.querySelector('[data-feedback-status]').textContent='已复制课程位置。';}catch{location.focus();location.select();dialog.querySelector('[data-feedback-status]').textContent='请复制已选中的课程位置。';}});
+})();
+
+/* Pure teaching models. Units and approximations are exposed beside each activity. */
+const StellarPhysics=(()=>{
+ const h=6.62607015e-34,c=299792458,k=1.380649e-23,sigma=5.670374419e-8;
+ const planck=(nm,T)=>{const l=nm*1e-9;return 2*h*c*c/(l**5*Math.expm1(h*c/(l*k*T)));};
+ const planckNu=(hz,T)=>2*h*hz**3/(c*c*Math.expm1(h*hz/(k*T)));
+ const magnitude=(ratio)=>-2.5*Math.log10(ratio);
+ const apparent=(M,d,A=0)=>M+5*Math.log10(d/10)+A;
+ const luminosity=(R,T)=>R*R*(T/5800)**4;
+ const color=(T)=>magnitude((planck(440,T)/planck(550,T))/(planck(440,10000)/planck(550,10000)));
+ const hydrogen=(T,ne)=>{const excited=4*Math.exp(-10.2*1.602176634e-19/(k*T));/* Z_I=2(1+excited), Z_II=1; the leading Saha factor 2 cancels the ground-state weight 2. */const ratio=(2*Math.PI*9.1093837e-31*k*T/(h*h))**1.5/ne*Math.exp(-13.6*1.602176634e-19/(k*T))/(1+excited);return {neutral:1/(1+ratio),excited:excited/(1+excited),lower:excited/(1+excited)/(1+ratio)};};
+ const slab=(I0,S,tau)=>({transmitted:I0*Math.exp(-tau),emitted:S*(-Math.expm1(-tau)),total:I0*Math.exp(-tau)+S*(-Math.expm1(-tau))});
+ const lineTau=(x,tc,tl)=>tc+tl*Math.exp(-x*x/2);
+ // z increases inward, total continuum depth 8; S(z)=1+g(z/8-1/2).
+ // Constant source within each cell, exact formal propagation from back to front.
+ const stratified=(factor,g,N=240)=>{let I=1+g/2;const dt=8*factor/N;for(let i=N-1;i>=0;i--){const z=(i+.5)/N;I=slab(I,1+g*(z-.5),dt).total;}return I;};
+ const limb=(mu,a,b,q=0)=>a+b*mu+2*q*mu*mu;
+ const grey=(tau,Teff)=>Teff*(.75*(tau+2/3))**.25;
+ const hydrogenEdge=n=>h*c/(13.6*1.602176634e-19/(n*n))*1e9;
+ // Fixed grey background; Eddington-Barbier estimate only, no equilibrium iteration.
+ const formation=(r,T,wave)=>{const tau=2/(3*r),temp=grey(tau,T);return {tau,temp,ratio:planck(wave,temp)/planck(wave,T)};};
+ const rosselandTwo=(a,b,w)=>1/(w/a+(1-w)/b);
+ const scaleHeight=(T,g,mu)=>k*T/(mu*1.6735575e-27*g);
+ // kappa = kappa0 * (P/P0)^n; surface P=0, tau=0.
+ const pressure=(tau,g,n,kappa0=.01,P0=10000)=>P0*((n+1)*g*tau/(kappa0*P0))**(1/(n+1));
+ // Illustrative normalized Gaussian core plus Lorentz wing, not an exact Voigt function.
+ const growthShape=(u,wing)=>((1-wing)*Math.exp(-u*u)/Math.sqrt(Math.PI)+wing/(Math.PI*(1+u*u)));
+ const growthResidual=(u,amount,width,wing,limit=.75)=>limit*(-Math.expm1(-amount/width*growthShape(u,wing)));
+ const growthWidth=(amount,width,wing,limit=.75)=>{
+  // Extend the Lorentz tail until its optical depth is below 0.002.
+  // Beyond the endpoint, use the first two optically thin tail terms.
+  const C=amount*wing/(Math.PI*width),end=Math.max(120,Math.sqrt(C/.002));
+  const count=Math.ceil(end/.1),step=end/count;let sum=0;
+  for(let i=0;i<count;i++)sum+=growthResidual((i+.5)*step,amount,width,wing,limit)*step;
+  const a=Math.atan(1/end),b=(a-end/(1+end*end))/2;
+  return 2*width*(sum+limit*(C*a-C*C*b/2));
+ };
+ // Inglis-Teller (original textbook Eq. 11.1): electron density in cm^-3.
+ const inglisTeller=upper=>10**(23.26-7.5*Math.log10(upper));
+ return {formation,rosselandTwo,scaleHeight,pressure,limb,grey,hydrogenEdge,slab,lineTau,stratified,hydrogen,growthShape,growthResidual,growthWidth,inglisTeller,planck,planckNu,magnitude,apparent,luminosity,color,sigma};
+})();
+if(typeof module!=='undefined')module.exports=StellarPhysics;
+
+(()=>{
+ const P=StellarPhysics,NS='http://www.w3.org/2000/svg';
+ function node(svg,tag,attrs={},text){const n=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=text;svg.append(n);return n;}
+ const line=(s,x1,y1,x2,y2,color='#7b8d9a',extra={})=>node(s,'line',{x1,y1,x2,y2,stroke:color,'stroke-width':2,...extra});
+ const label=(s,x,y,t,extra={})=>node(s,'text',{x,y,...extra},t);
+ function axes(s,xlabel,ylabel,xmax=1,ymax=1){line(s,65,300,660,300);line(s,65,300,65,40);label(s,355,345,xlabel,{'text-anchor':'middle'});label(s,65,23,ylabel);return {x:v=>65+595*v/xmax,y:v=>300-250*v/ymax};}
+ function curve(s,points,color='#eab76f',dash=false){node(s,'path',{d:points.map(([x,y],i)=>`${i?'L':'M'}${x.toFixed(2)} ${y.toFixed(2)}`).join(' '),fill:'none',stroke:color,'stroke-width':3,...(dash?{'stroke-dasharray':'7 6'}:{})});}
+ const fmt=(n,d=2)=>Number(n).toFixed(d);
+ const scientific=(n,d=2)=>{const [mantissa,exponent]=n.toExponential(d).split('e');const sup={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};return mantissa+' × 10'+String(Number(exponent)).split('').map(c=>sup[c]).join('');};
+ for(const lab of document.querySelectorAll('[data-explorer]')){
+  const svg=lab.querySelector('svg'),result=lab.querySelector('.lab-result');
+  function update(){
+   const v={};for(const input of lab.querySelectorAll('[data-param]')){v[input.dataset.param]=input.tagName==='SELECT'?input.value:Number(input.value);const out=lab.querySelector(`[data-out="${input.dataset.param}"]`);if(out)out.textContent=input.value+(input.dataset.param==='T'?' K':input.dataset.param==='d'?' pc':input.dataset.param==='R'?' R☉':'');}
+   svg.replaceChildren();let text='';
+   switch(lab.dataset.explorer){
+    case 'nongrey':{const a=axes(svg,'参考光学深度（向内）','T / T₀',3,1.5);for(const x of [0,1,2,3])label(svg,a.x(x),322,x,{'text-anchor':'middle'});for(const y of [.5,1,1.5])label(svg,58,a.y(y)+5,y,{'text-anchor':'end'});curve(svg,Array.from({length:101},(_,i)=>[a.x(i*.03),a.y(P.grey(i*.03,1))]));const f=P.formation(v.r,v.T,v.wave);line(svg,a.x(f.tau),40,a.x(f.tau),300,'#8ccac8',{'stroke-dasharray':'8 5'});node(svg,'circle',{cx:a.x(f.tau),cy:a.y(f.temp/v.T),r:6,fill:'#fff1c9'});text=`r=${fmt(v.r)}：τλ=2/3 对应 τR=${fmt(f.tau,3)}，T=${fmt(f.temp,0)} K。在 ${v.wave} nm，出射通量 / 同温度参数灰模型通量 ≈ ${fmt(f.ratio,3)}。此比值只比较同一个波长。`;break;}
+    case 'rosseland':{const R=P.rosselandTwo(v.a,v.b,v.w),A=v.w*v.a+(1-v.w)*v.b;for(const [i,name,value]of [[0,'波段 A',v.a],[1,'波段 B',v.b],[2,'Rosseland',R],[3,'算术平均',A]]){const y=65+i*62;label(svg,145,y+20,name,{'text-anchor':'end'});node(svg,'rect',{x:160,y,width:420*value/10,height:27,fill:i===2?'#eab76f':'#8ccac8'});label(svg,170+420*value/10,y+20,fmt(value,2));}label(svg,350,335,'各不透明度 / κ₀；共同线性标尺',{'text-anchor':'middle'});text=`κR/κ₀=${fmt(R,3)}，算术平均=${fmt(A,3)}。A 波段承担 ${fmt(100*(v.w/v.a)*R,1)}% 的扩散通量，B 波段承担 ${fmt(100*((1-v.w)/v.b)*R,1)}%。`;break;}
+    case 'scaleheight':{const a=axes(svg,'向外高度 z / km','压强 P / P₀',1000,1);for(const x of [0,200,400,600,800,1000])label(svg,a.x(x),322,x,{'text-anchor':'middle'});for(const y of [0,.5,1])label(svg,58,a.y(y)+5,y,{'text-anchor':'end'});const H=P.scaleHeight(v.T,v.g,v.mu)/1000,H0=P.scaleHeight(6000,270,1.3)/1000;for(const [hh,col,dash]of [[H0,'#8ccac8',true],[H,'#eab76f',false]])curve(svg,Array.from({length:201},(_,i)=>[a.x(i*5),a.y(Math.exp(-i*5/hh))]),col,dash);text=`H=${fmt(H,1)} km；向外上升一个 H，P/P₀=e⁻¹≈0.368。在 z=200 km，P/P₀=${fmt(Math.exp(-200/H),3)}。${H>1000?'当前标高超出图中 1000 km 的横轴范围。':''}`;break;}
+    case 'pressure':{const a=axes(svg,'向内光学深度','气体压强 / kPa',2,85);for(const x of [0,.5,1,1.5,2])label(svg,a.x(x),322,x,{'text-anchor':'middle'});for(const y of [0,20,40,60,80])label(svg,58,a.y(y)+5,y,{'text-anchor':'end'});for(const [g,col,dash]of [[100,'#8ccac8',true],[v.g,'#eab76f',false]])curve(svg,Array.from({length:101},(_,i)=>[a.x(i/50),a.y(P.pressure(i/50,g,v.n)/1000)]),col,dash);const p=P.pressure(v.tau,v.g,v.n),p0=P.pressure(v.tau,100,v.n);node(svg,'circle',{cx:a.x(v.tau),cy:a.y(p/1000),r:6,fill:'#fff1c9'});text=`τR=${fmt(v.tau,1)}：P=${fmt(p/1000,3)} kPa；相对 g=100 m s⁻² 的压强比=${fmt(p/p0,3)}。重力指数 1/(n+1)=${fmt(1/(v.n+1),3)}。`;break;}
+
+    case 'limb':{const a=axes(svg,'方向余弦 μ（近边缘 → 中心）','强度 / Iᵣ',1,3.5);for(const x of [0,.2,.4,.6,.8,1])label(svg,a.x(x),322,x,{'text-anchor':'middle'});for(const y of [0,1,2,3])label(svg,55,a.y(y)+5,y,{'text-anchor':'end'});curve(svg,Array.from({length:101},(_,i)=>[a.x(i/100),a.y(P.limb(i/100,.4,v.b,v.q))]));curve(svg,Array.from({length:101},(_,i)=>{const m=i/100;return[a.x(m),a.y(.4+v.b*m+v.q*m*m)];}),'#8ccac8',true);const I=P.limb(v.mu,.4,v.b,v.q);node(svg,'circle',{cx:a.x(v.mu),cy:a.y(I),r:6,fill:'#fff1c9'});text=`μ=${fmt(v.mu)}，出射 I/Iᵣ=${fmt(I,3)}；S(τ=μ)/Iᵣ=${fmt(.4+v.b*v.mu+v.q*v.mu*v.mu,3)}。差值 qμ²=${fmt(v.q*v.mu*v.mu,3)}；F/(πIᵣ)=${fmt(.4+2*v.b/3+v.q,3)}。`;break;}
+    case 'grey':{const a=axes(svg,'向内光学深度 τ','温度 / K',5,15000);for(const t of [0,1,2,3,4,5])label(svg,a.x(t),322,t,{'text-anchor':'middle'});for(const y of [0,5000,10000,15000])label(svg,58,a.y(y)+5,y,{'text-anchor':'end'});for(const [T,col,dash]of [[6000,'#8ccac8',true],[v.T,'#eab76f',false]])curve(svg,Array.from({length:201},(_,i)=>[a.x(i/40),a.y(P.grey(i/40,T))]),col,dash);line(svg,a.x(2/3),40,a.x(2/3),300,'#edf0e9',{'stroke-dasharray':'2 5'});node(svg,'circle',{cx:a.x(v.tau),cy:a.y(P.grey(v.tau,v.T)),r:6,fill:'#fff1c9'});text=`τ=${fmt(v.tau)}：T=${fmt(P.grey(v.tau,v.T),0)} K；T / 有效温度 =${fmt(P.grey(v.tau,1),3)}。表面 T(0)=${fmt(P.grey(0,v.T),0)} K；每层净通量 F=${scientific(P.sigma*v.T**4)} W m⁻²。`;break;}
+    case 'edges':{const E=1239.841984/v.wave,threshold=13.6/v.n**2,y=e=>290-e/26*240;line(svg,110,290,640,290);for(const [e,name,col,dash]of [[threshold,'电离阈值','#8ccac8','8 5'],[E,'光子能量','#eab76f','']]){line(svg,120,y(e),620,y(e),col,{'stroke-dasharray':dash});label(svg,130,name==='电离阈值'?35:65,`${name} ${fmt(e,4)} eV`);}label(svg,110,335,'能量向上增大；实线为光子，虚线为电离阈值');text=`n=${v.n}，阈值波长 ${fmt(P.hydrogenEdge(v.n),1)} nm；当前光子 ${fmt(E,4)} eV：${E>=threshold?'能量足以电离，超出的能量可成为电子动能':'能量不足以从此能级电离'}。初始能级的粒子数仍决定吸收贡献。`;break;}
+    case 'projection':{const c=Math.cos(v.theta*Math.PI/180),sn=Math.sin(v.theta*Math.PI/180),len=72*v.area,cx=355,cy=172;
+ for(const y of [100,140,180,220,260]){line(svg,55,y,200,y,'#eab76f');node(svg,'path',{d:`M190 ${y-5} L200 ${y} L190 ${y+5}`,fill:'none',stroke:'#eab76f'});}
+ line(svg,cx-sn*len,cy+c*len,cx+sn*len,cy-c*len,'#c9e4e1',{'stroke-width':7});line(svg,cx,cy,cx+105*c,cy+105*sn,'#91aaa8',{'stroke-dasharray':'5 5'});
+ line(svg,540,cy-c*len,540,cy+c*len,'#eab76f',{'stroke-width':6});for(const k of [-1,1])line(svg,cx+k*sn*len,cy-k*c*len,540,cy-k*c*len,'#718686',{'stroke-dasharray':'3 5','stroke-width':1});
+ node(svg,'path',{d:`M${cx+35} ${cy} A35 35 0 0 1 ${cx+35*c} ${cy+35*sn}`,fill:'none',stroke:'#91aaa8'});label(svg,cx+112*c,cy+112*sn+18,'法线');label(svg,55,48,'固定方向的光线 →');label(svg,cx-60,335,'接收面 A');label(svg,500,335,'投影 A cosθ');label(svg,385,60,`θ = ${v.theta}°`);text=`投影面积 / A₀ = ${fmt(v.area*c,3)}；接收能量 E/E₀ = ${fmt(v.area*c,3)}。比强度保持不变。`;lab.querySelector('[data-out=theta]').textContent=v.theta+'°';break;}
+    case 'transfer':{const a=axes(svg,'沿光路累计光学深度 τ','比强度 / Iᵣ',8,2.15);for(const y of [0,.5,1,1.5,2]){label(svg,55,a.y(y)+5,y,{'text-anchor':'end'});line(svg,65,a.y(y),660,a.y(y),'#34475a',{'stroke-width':1});}for(const n of [0,2,4,6,8])label(svg,a.x(n),322,n,{'text-anchor':'middle'});
+ line(svg,65,a.y(v.S),660,a.y(v.S),'#849aac',{'stroke-dasharray':'10 4 2 4','stroke-width':1});label(svg,665,a.y(v.S)+4,'S');
+ for(const [key,color,dash]of [['transmitted','#8ccac8','9 6'],['emitted','#e49d79','2 5'],['total','#eab76f','']]){const pts=Array.from({length:161},(_,i)=>[a.x(i/20),a.y(P.slab(v.I0,v.S,i/20)[key])]);curve(svg,pts,color);svg.lastChild.setAttribute('stroke-dasharray',dash);}
+ line(svg,a.x(v.tau),40,a.x(v.tau),300,'#edf0e9',{'stroke-dasharray':'3 6','stroke-width':1});const t=P.slab(v.I0,v.S,v.tau);node(svg,'circle',{cx:a.x(v.tau),cy:a.y(t.total),r:6,fill:'#fff1c9'});text=`τ=${fmt(v.tau)}：透射背景 ${fmt(t.transmitted,3)} + 气层发射 ${fmt(t.emitted,3)} = 出射总强度 ${fmt(t.total,3)}（均除以 Iᵣ）。背景保留 ${fmt(100*Math.exp(-v.tau),1)}%。`;break;}
+    case 'lineformation':{const a=axes(svg,'离线心的距离 x / 固定线宽','出射比强度 / Iᵣ',10,2.15);a.x=x=>65+(x+5)*59.5;for(const y of [0,.5,1,1.5,2]){label(svg,55,a.y(y)+5,y,{'text-anchor':'end'});line(svg,65,a.y(y),660,a.y(y),'#34475a',{'stroke-width':1});}for(const x of [-4,-2,0,2,4])label(svg,a.x(x),322,x,{'text-anchor':'middle'});
+ const cont=P.slab(v.I0,v.S,v.continuum).total,center=P.slab(v.I0,v.S,v.continuum+v.lineDepth).total;
+ line(svg,65,a.y(cont),660,a.y(cont),'#8ccac8',{'stroke-dasharray':'8 6'});curve(svg,Array.from({length:301},(_,i)=>{const x=-5+i/30;return[a.x(x),a.y(P.slab(v.I0,v.S,P.lineTau(x,v.continuum,v.lineDepth)).total)];}));node(svg,'circle',{cx:a.x(0),cy:a.y(center),r:5,fill:'#fff1c9'});
+    const diff=center-cont;label(svg,85,50,'实线：含谱线　虚线：连续谱');text=`线心 τ=${fmt(v.continuum+v.lineDepth)}；连续谱 I꜀/Iᵣ=${fmt(cont,3)}，线心 Iₗ/Iᵣ=${fmt(center,3)}。差值 ${diff>=0?'+':''}${fmt(diff,3)}：${Math.abs(diff)<1e-5?'谱线对比消失':diff<0?'吸收线':'发射线'}。`;break;}
+    case 'growth':{const x=q=>65+(q+2)*595/6,y=w=>300-(w+3)*250/5.4;
+     line(svg,65,300,660,300);line(svg,65,300,65,40);label(svg,355,345,'log₁₀ Q（相对吸收原子数 × f）',{'text-anchor':'middle'});label(svg,65,23,'log₁₀(W / 参考宽度)');
+     for(const q of [-2,-1,0,1,2,3,4])label(svg,x(q),322,q,{'text-anchor':'middle'});for(const w of [-3,-2,-1,0,1,2])label(svg,55,y(w)+5,w,{'text-anchor':'end'});
+     const samples=Array.from({length:81},(_,i)=>{const q=-2+6*i/80;return[x(q),y(Math.log10(P.growthWidth(10**q,v.width,v.wing)))];});curve(svg,samples);
+     curve(svg,Array.from({length:40},(_,i)=>{const q=-2+3.5*i/39;return[x(q),y(Math.log10(.75*10**q))];}),'#8ccac8',true);
+     const Q=10**v.logAmount,W=P.growthWidth(Q,v.width,v.wing),R=P.growthResidual(0,Q,v.width,v.wing),slope=Math.log(P.growthWidth(Q*1.1,v.width,v.wing)/P.growthWidth(Q/1.1,v.width,v.wing))/Math.log(1.1**2);
+     node(svg,'circle',{cx:x(v.logAmount),cy:y(Math.log10(W)),r:7,fill:'#fff1c9'});label(svg,350,55,'实线：当前模型　虚线：弱线线性参考',{'text-anchor':'middle'});
+     text=`Q=${fmt(Q,Q<1?3:1)}；W/参考宽度=${fmt(W,3)}；中心线深=${fmt(R,3)}（上限 0.75）；局部增长斜率 d log W/d log Q≈${fmt(slope,2)}。在极弱线斜率接近 1，中心饱和后小于 1。`;break;}
+    case 'inglisteller':{const x=n=>65+(n-7)*595/13,y=d=>300-(d-13)*250/5;
+     line(svg,65,300,660,300);line(svg,65,300,65,40);label(svg,355,345,'最后可分辨线的上能级 nᵤ',{'text-anchor':'middle'});label(svg,65,23,'log₁₀(nₑ / cm⁻³)');
+     for(const n of [7,9,12,15,18,20])label(svg,x(n),322,n,{'text-anchor':'middle'});for(const d of [13,14,15,16,17,18])label(svg,55,y(d)+5,d,{'text-anchor':'end'});
+     curve(svg,Array.from({length:131},(_,i)=>{const n=7+i/10;return[x(n),y(Math.log10(P.inglisTeller(n)))];}));const ne=P.inglisTeller(v.upper);node(svg,'circle',{cx:x(v.upper),cy:y(Math.log10(ne)),r:7,fill:'#fff1c9'});
+     label(svg,355,58,'Hα: n=3   Hβ: n=4   Hγ: n=5',{'text-anchor':'middle'});text=`nᵤ=${v.upper} 时，log₁₀(nₑ/cm⁻³)=${fmt(Math.log10(ne),3)}，nₑ≈${scientific(ne,2)} cm⁻³ = ${scientific(ne*1e6,2)} m⁻³。nᵤ 越大，按此近似推得的电子密度越低。`;break;}
+    case 'stratification':{const x=z=>75+z/8*575,y=S=>280-(S-.1)/1.8*205;line(svg,75,280,650,280);line(svg,75,280,75,55);label(svg,75,25,'源函数 S / Iᵣ');label(svg,350,337,'连续谱光深 z（向内增大）',{'text-anchor':'middle'});for(const n of [0,2,4,6,8])label(svg,x(n),305,n,{'text-anchor':'middle'});for(const n of [.5,1,1.5])label(svg,60,y(n)+5,n,{'text-anchor':'end'});
+ curve(svg,[[x(0),y(1-v.gradient/2)],[x(8),y(1+v.gradient/2)]],'#eab76f');for(const [z,col,dash,t]of [[1,'#8ccac8','8 5','连续谱 z=1'],[1/v.opacity,'#e49d79','2 5','线心 z=1/r']]){line(svg,x(z),70,x(z),280,col,{'stroke-dasharray':dash});node(svg,'circle',{cx:x(z),cy:y(1+v.gradient*(z/8-.5)),r:5,fill:col});label(svg,345,t.startsWith('连续')?60:86,t,{fill:col});}
+ const ic=P.stratified(1,v.gradient),il=P.stratified(v.opacity,v.gradient);text=`连续谱出射 ${fmt(ic,4)}；线心出射 ${fmt(il,4)}（均除以 Iᵣ）。${Math.abs(ic-il)<1e-6?'两者相等，谱线消失。':il<ic?'线心更暗：吸收线。':'线心更亮：发射线。'}竖线仅标记光深为 1 的位置；实际数值累加了全部层的贡献。`;break;}
+    case 'brightness':{const ratio=v.L*(10/v.d)**2,dm=P.magnitude(ratio);node(svg,'circle',{cx:110,cy:145,r:35,fill:'#eab76f'});label(svg,110,205,`L = ${fmt(v.L,1)} L₀`,{'text-anchor':'middle'});const x=240+v.d*3.6;line(svg,160,145,x-20,145,'#eab76f',{'stroke-dasharray':'6 7'});node(svg,'rect',{x:x-10,y:100,width:18,height:90,fill:'#8ccac8'});label(svg,x,220,'探测器',{'text-anchor':'middle'});label(svg,(x+145)/2,122,`${v.d} pc`,{'text-anchor':'middle'});label(svg,65,270,'接收到的通量 / 参考通量');node(svg,'rect',{x:65,y:285,width:595,height:17,fill:'#34475a'});node(svg,'rect',{x:65,y:285,width:595*Math.min(ratio,1),height:17,fill:'#eab76f'});label(svg,65,335,ratio>1?'柱条封顶于参考通量；完整数值见下方。':'固定标尺：满格 = 参考通量');text=`通量比 ${fmt(ratio,3)}　｜　星等差 Δm = ${fmt(dm)}。${dm>0?'看起来更暗，星等变大。':dm<0?'看起来更亮，星等变小。':'与参考一样亮。'}`;break;}
+    case 'color':{const a=axes(svg,'波长 / nm','归一化 Bλ',900,1.1),max=P.planck(2.897771955e6/v.T,v.T);for(const [nm,col,name]of [[440,'#81a5ec','B'],[550,'#88c7ac','V']]){node(svg,'rect',{x:a.x(nm-15),y:40,width:a.x(30)-65,height:260,fill:col,opacity:.25});label(svg,a.x(nm),65,`${name} 窗`,{'text-anchor':'middle'});}curve(svg,Array.from({length:240},(_,i)=>{const nm=100+i*800/239;return[a.x(nm),a.y(P.planck(nm,v.T)/max)];}));for(const n of [200,400,600,800])label(svg,a.x(n),322,n,{'text-anchor':'middle'});text=`蓝/绿窄窗通量比 ${fmt(P.planck(440,v.T)/P.planck(550,v.T))}　｜　教学色指数 ${fmt(P.color(v.T))}。数值依赖这里选择的零点与窄窗。`;break;}
+    case 'airmass':{const a=axes(svg,'大气质量 X','m − m₀ / mag（向上增大）',3,2);curve(svg,[[a.x(0),a.y(0)],[a.x(3),a.y(v.k*3)]]);for(const x of [1,2,3]){node(svg,'circle',{cx:a.x(x),cy:a.y(v.k*x),r:5,fill:'#83bbb8'});label(svg,a.x(x),323,x,{'text-anchor':'middle'});}node(svg,'circle',{cx:a.x(v.X),cy:a.y(v.k*v.X),r:8,fill:'#eab76f'});label(svg,80,278,'X=0：外推到大气外');for(const y of [0.5,1,1.5,2])label(svg,56,a.y(y)+5,fmt(y,1),{'text-anchor':'end'});text=`当前 m = ${fmt(8+v.k*v.X)}　｜　扣除 kX = ${fmt(v.k*v.X)}　→　m₀ = 8.00。地面天顶约 X=1，仍有消光。`;break;}
+    case 'cmd':{const x=n=>90+(n+.4)/2.4*540,y=n=>45+(n+5)/23*250;line(svg,65,300,660,300);line(svg,65,300,65,40);label(svg,355,345,'颜色 B − V（示意）',{'text-anchor':'middle'});label(svg,65,23,v.axis==='M'?'绝对星等 Mᵥ（上方更亮）':'视星等 mᵥ（上方更亮）');for(const m of [-5,0,5,10,15]){label(svg,55,y(m)+5,m,{'text-anchor':'end'});line(svg,65,y(m),660,y(m),'#34475a',{'stroke-width':1});}for(const b of [0,0.5,1,1.5])label(svg,x(b),322,b,{'text-anchor':'middle'});const shift=v.axis==='m'?5*Math.log10(v.d/10):0;for(let i=0;i<18;i++){const b=v.group==='main'?-.25+i*.105:v.group==='giant'?.7+i*.045:-.25+i*.065;const M=v.group==='main'?-3+i*.88:v.group==='giant'?-2.4+i*.15:10.3+i*.16;node(svg,'circle',{cx:x(b),cy:y(M+shift),r:5,fill:b<.4?'#a9cafa':b<.9?'#f2d9a0':'#e79d76'});}text=`距离模数 ${fmt(5*Math.log10(v.d/10))} mag。${v.axis==='M'?'已统一到 10 pc，调整距离不会移动这些点。':'距离变远，所有点向下移动相同星等；颜色不因纯几何稀释而变化。'}`;break;}
+    case 'hydrogen':{const ne=10**v.ne,a=axes(svg,'温度 / K','H I 的 n=2 占全部氢比例 / 本曲线峰值',25000,1.1),samples=Array.from({length:300},(_,i)=>{const t=4000+i*21000/299;return[t,P.hydrogen(t,ne).lower];}),max=Math.max(...samples.map(p=>p[1]));curve(svg,samples.map(([t,n])=>[a.x(t),a.y(n/max)]));const h=P.hydrogen(v.T,ne);node(svg,'circle',{cx:a.x(v.T),cy:a.y(h.lower/max),r:7,fill:'#fff1c9'});for(const t of [5000,10000,15000,20000,25000])label(svg,a.x(t),322,t,{'text-anchor':'middle'});text=`中性氢占比 ${(100*h.neutral).toFixed(2)}%　｜　中性氢内 n=2 占比 ${scientific(h.excited,2)}　｜　全部氢中的 n=2 占比 ${scientific(h.lower,2)}。改变电子密度也会移动峰。`;break;}
+    case 'spectra':{const types=['O','B','A','F','G','K','M'],features=['He II 显著；氢线较弱','He I 显著；氢线增强','巴耳末线最显著','金属线逐渐显著；氢线减弱','金属线丰富；氢线更弱','中性金属特征显著','分子带显著；氢线弱'];const j=v.type,a=axes(svg,'波长 / nm','相对连续谱（示意）',710,1.15);a.x=nm=>65+(nm-380)/330*595;const H=[.12,.35,.78,.53,.3,.17,.07][j],met=[.03,.05,.08,.22,.36,.52,.45][j],he=[.1,.55,0,0,0,0,0][j];const dips=[[434,H,2.5],[486,H,3],[656,H*.8,3],[447,he,2],[454,j===0?.6:j===1?.1:0,2],[527,met,3],[589,met,3]];const pts=Array.from({length:601},(_,i)=>{const l=380+i*330/600;let f=1;for(const [center,amp,w]of dips)f-=amp*Math.exp(-.5*((l-center)/w)**2);if(j===6)f-=.42*Math.exp(-.5*((l-620)/18)**2)+.35*Math.exp(-.5*((l-685)/13)**2);return[a.x(l),a.y(Math.max(.02,f))];});curve(svg,pts);for(const nm of [400,500,600,700])label(svg,a.x(nm),322,nm,{'text-anchor':'middle'});for(const [nm,t]of [[434,'Hγ'],[486,'Hβ'],[656,'Hα']])label(svg,a.x(nm),55,t,{'text-anchor':'middle'});if(j<2)label(svg,a.x(j===0?454:447),83,j===0?'He II':'He I',{'text-anchor':'middle'});label(svg,90,105,types[j],{'font-size':40,fill:'#eab76f'});text=`${types[j]} 型：${features[j]}。O → B → A → F → G → K → M 是由热到冷的序列；这些线深只是定性提示。`;lab.querySelector('[data-out=type]').textContent=types[j];break;}
+    case 'blackbody':{const isL=v.density==='lambda',xmax=isL?2500:2000,f=(x,T)=>isL?P.planck(x,T):P.planckNu(x*1e12,T),peak=T=>isL?2.897771955e6/T:5.87892576e10*T/1e12,scale=v.scale==='normalized',unit=f(peak(6000),6000);const a=axes(svg,isL?'波长 λ / nm':'频率 ν / THz',scale?'各曲线按自己的峰归一化':'强度 / 6000 K 峰值（对数刻度）',xmax,scale?1.07:6);if(!scale){for(const [v,t]of [[0,'10⁻⁴'],[2,'10⁻²'],[4,'1'],[6,'10²']])label(svg,56,a.y(v)+5,t,{'text-anchor':'end'});}for(const [T,col,dash]of [[6000,'#849aac',true],[v.T,'#eab76f',false]]){const norm=scale?f(peak(T),T):unit;curve(svg,Array.from({length:400},(_,i)=>{const x=20+i*(xmax-20)/399;const ratio=f(x,T)/norm;return[a.x(x),a.y(scale?ratio:Math.max(0,Math.min(6,Math.log10(ratio)+4)))];}),col,dash);}for(const n of (isL?[500,1000,1500,2000,2500]:[400,800,1200,1600,2000]))label(svg,a.x(n),322,n,{'text-anchor':'middle'});line(svg,a.x(peak(v.T)),50,a.x(peak(v.T)),300,'#eab76f',{'stroke-dasharray':'3 5','stroke-width':1});text=`峰位置 ${fmt(peak(v.T),1)} ${isL?'nm':'THz'}　｜　总表面流量为 6000 K 的 ${fmt((v.T/6000)**4)} 倍。${scale?'峰高已归一化，不能由图中峰高判断总能量。':'同一标尺下，升温使各波长或频率处的强度都增大。'}`;break;}
+    case 'temperature':{const r=25*v.R;node(svg,'circle',{cx:350,cy:155,r,fill:v.T<5000?'#df986e':v.T<8000?'#edd4a1':'#accbed'});line(svg,350,155,350+r,155,'#142235');label(svg,350,155+r+30,`R = ${fmt(v.R,1)} R☉`,{'text-anchor':'middle'});label(svg,65,325,'圆盘半径随 R 成比例；每单位面积的能量输出由 T_eff 决定。');text=`表面流量 σT⁴ = ${scientific(P.sigma*v.T**4,3)} W m⁻²　｜　光度 L/L☉ = ${fmt(P.luminosity(v.R,v.T))}。`;break;}
+   }
+   result.textContent=text;
+   if(['nongrey','rosseland','scaleheight','pressure'].includes(lab.dataset.explorer)){
+    const pattern=/([κτ])([Rλ])/g;let start=0;result.replaceChildren();
+    for(const match of text.matchAll(pattern)){result.append(text.slice(start,match.index),match[1]);const sub=document.createElement('sub');sub.textContent=match[2];result.append(sub);start=match.index+match[0].length;}result.append(text.slice(start));
+   }
+   svg.setAttribute('aria-label',lab.querySelector('h3').textContent+'。'+text);
+  }
+  for(const c of lab.querySelectorAll('[data-param]'))c.addEventListener('input',update);update();
+ }
+ // Native anchors also reveal a target inside an optional explanation.
+ function reveal(){const id=decodeURIComponent(location.hash.slice(1));let target=document.getElementById(id);if(!target)return;for(let parent=target.parentElement;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;}
+ window.addEventListener('hashchange',reveal);reveal();
+})();
+
+// Native SVG and controls only. No evaluation of strings or external requests.
+const StellarActivityUI=(()=>{
+ const NS='http://www.w3.org/2000/svg';
+ function node(svg,tag,attrs={},text){const n=document.createElementNS(NS,tag);for(const [key,value]of Object.entries(attrs))n.setAttribute(key,String(value));if(text!==undefined)n.textContent=text;svg.append(n);return n;}
+ const line=(svg,x1,y1,x2,y2,color='#7b8d9a',extra={})=>node(svg,'line',{x1,y1,x2,y2,stroke:color,'stroke-width':2,...extra});
+ const label=(svg,x,y,text,extra={})=>node(svg,'text',{x,y,...extra},text);
+ function axes(svg,xlabel,ylabel,xmax=1,ymax=1){line(svg,65,300,660,300);line(svg,65,300,65,40);label(svg,355,345,xlabel,{'text-anchor':'middle'});label(svg,65,23,ylabel);return {x:value=>65+595*value/xmax,y:value=>300-250*value/ymax};}
+ function curve(svg,points,color='#eab76f',dash=false){return node(svg,'path',{d:points.map(([x,y],i)=>`${i?'L':'M'}${Number(x).toFixed(2)} ${Number(y).toFixed(2)}`).join(' '),fill:'none',stroke:color,'stroke-width':3,...(dash?{'stroke-dasharray':'7 6'}:{})});}
+ const fmt=(value,digits=2)=>Number(value).toFixed(digits);
+ const scientific=(value,digits=2)=>{const [mantissa,exponent]=Number(value).toExponential(digits).split('e');const supers={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};return mantissa+' × 10'+String(Number(exponent)).split('').map(c=>supers[c]).join('');};
+ function values(lab){const result={};const outputs=[...lab.querySelectorAll('[data-out]')];for(const input of lab.querySelectorAll('[data-param]')){const key=input.dataset.param;result[key]=input.tagName==='SELECT'?input.value:Number(input.value);const output=outputs.find(output=>output.dataset.out===key);if(output)output.textContent=input.value+(input.dataset.unit?' '+input.dataset.unit:'');}return result;}
+ function mount(type,update){for(const lab of document.querySelectorAll(`[data-lesson-activity="${type}"]`)){const svg=lab.querySelector('svg'),result=lab.querySelector('.lab-result');const refresh=()=>{svg.replaceChildren();const text=update({lab,svg,result,values:values(lab)});if(typeof text==='string')result.textContent=text;svg.setAttribute('aria-label',lab.querySelector('h3').textContent+'。'+result.textContent);};for(const input of lab.querySelectorAll('[data-param]'))input.addEventListener('input',refresh);refresh();}}
+ return Object.freeze({node,line,label,axes,curve,fmt,scientific,values,mount});
+})();
+
+(() => {
+    const U=StellarActivityUI, C={mint:'#7de0bd',red:'#ff947e',gold:'#f5d56f',blue:'#9dccff',muted:'#9baeb0'};
+ const text=(s,x,y,t,extra={})=>U.label(s,x,y,t,{'style':'font-size:18px',...extra});
+ const dot=(s,x,y,r,color,extra={})=>U.node(s,'circle',{cx:x,cy:y,r,fill:color,...extra});
+ const panes=s=>[U.node(s,'g',{'data-pane':'left'}),U.node(s,'g',{'data-pane':'right'})];
+ function star(s,x,y,r,color,id){
+  const defs=U.node(s,'defs',{}),g=U.node(defs,'radialGradient',{id,cx:'.35',cy:'.3',r:'.7'});
+  for(const [offset,c] of [['0','#fff5cf'],['.35',color],['1','#3a222a']])U.node(g,'stop',{offset,'stop-color':c});
+  dot(s,x,y,r,'url(#'+id+')',{stroke:color,'stroke-width':1.5});
+  for(let k=0;k<55;k++){const angle=k*2.39996,q=r*.92*Math.sqrt((k+.5)/55);dot(s,x+q*Math.cos(angle),y+q*Math.sin(angle),Math.max(.7,r*.013),k%3?'#fff8df':'#34242b',{opacity:.17});}
+ }
+ const temperatureColor=T=>T<5000?'#ffac72':T<8000?'#ffe5a0':'#a9d9ff';
+ const arrow=(s,x,y,dx,dy,color)=>{U.line(s,x,y,x+dx,y+dy,color,{'stroke-width':4});const n=Math.hypot(dx,dy);if(n>0){const ux=dx/n,uy=dy/n;U.node(s,'path',{d:'M'+(x+dx-10*ux+5*uy)+' '+(y+dy-10*uy-5*ux)+' L'+(x+dx)+' '+(y+dy)+' L'+(x+dx-10*ux-5*uy)+' '+(y+dy-10*uy+5*ux),fill:'none',stroke:color,'stroke-width':3});}};
+ function chart(s,x0,y0,w,h,xmin,xmax,ymin,ymax,xs,ys){
+  const x=v=>x0+w*(v-xmin)/(xmax-xmin),y=v=>y0+h-h*(v-ymin)/(ymax-ymin);
+  for(const n of xs){U.line(s,x(n),y0,x(n),y0+h,'#3e5351',{'stroke-width':1});text(s,x(n),y0+h+24,n,{'text-anchor':'middle'});}
+  for(const n of ys){U.line(s,x0,y(n),x0+w,y(n),'#3e5351',{'stroke-width':1});text(s,x0-10,y(n)+6,n,{'text-anchor':'end'});}
+  return {x,y};
+ }
+ function mountLab(type,draw,animation){
+  for(const lab of document.querySelectorAll('[data-lesson-activity="'+type+'"]')){
+   const svg=lab.querySelector('svg'),result=lab.querySelector('.lab-result'),play=lab.querySelector('[data-play]');
+   let running=false,raf=0,last=0,elapsed=0,position=0;
+   const paint=()=>{svg.replaceChildren();const answer=draw(svg,U.values(lab));result.textContent=answer;svg.setAttribute('aria-label',lab.querySelector('h3').textContent+'。'+answer);
+    const compact=lab.clientWidth<600,right=svg.querySelector('[data-pane="right"]');svg.setAttribute('viewBox',compact&&right?'0 0 350 720':svg.dataset.customBox||'0 0 700 360');
+    if(right)right.setAttribute('transform',compact?'translate(-350 360)':'translate(0 0)');
+    if(compact&&!right&&!svg.dataset.customBox)for(const label of svg.querySelectorAll('text'))label.style.fontSize='26px';
+    svg.style.width='100%';svg.style.maxWidth=svg.dataset.customBox?'620px':'900px';
+   };
+   const stop=()=>{running=false;cancelAnimationFrame(raf);if(play){play.textContent='▶';play.setAttribute('aria-label','播放动画');play.title='播放动画';}result.setAttribute('aria-live','polite');};
+   const step=time=>{if(!running)return;const dt=Math.min((time-last)/1000,.1);last=time;elapsed+=dt;
+    if(elapsed>=.03){const input=lab.querySelector('[data-param="'+animation.key+'"]');let next=position+animation.rate*elapsed;elapsed=0;
+     if(next>Number(input.max)){if(animation.loop)next=Number(input.min);else{next=Number(input.max);stop();}}
+     if(next<Number(input.min)){next=Number(input.min);stop();}position=next;input.value=String(next);paint();}
+    if(running)raf=requestAnimationFrame(step);
+   };
+   for(const input of lab.querySelectorAll('[data-param]'))input.addEventListener('input',()=>{stop();paint();});
+   if(play){play.addEventListener('click',()=>{if(running){stop();return;}const input=lab.querySelector('[data-param="'+animation.key+'"]');if(!animation.loop&&((animation.rate>0&&Number(input.value)>=Number(input.max))||(animation.rate<0&&Number(input.value)<=Number(input.min))))input.value=animation.start;position=Number(input.value);elapsed=0;running=true;last=performance.now();play.textContent='Ⅱ';play.setAttribute('aria-label','暂停动画');play.title='暂停动画';result.setAttribute('aria-live','off');raf=requestAnimationFrame(step);});lab.querySelector('[data-restart]').addEventListener('click',()=>{stop();lab.querySelector('[data-param="'+animation.key+'"]').value=animation.start;paint();});}
+   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});window.addEventListener('pagehide',stop);window.addEventListener('beforeprint',stop);
+   new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stop();}).observe(lab);
+   let width=0;new ResizeObserver(entries=>{const next=entries[0].contentRect.width;if(Math.abs(next-width)>1){width=next;paint();}}).observe(lab);
+   paint();
+  }
+ }
+    const model = function cloudModel(v){
+  if(v.temp!==undefined)return 3000*(v.temp/(10*v.mu))**1.5*10**(-v.density/2);
+  if(v.knee!==undefined){
+    const peak=Math.min(v.logrho,v.knee);
+    return {mass:10**(3-peak/2+(v.logrho-peak)/2),peak};
+  }
+  const r=1-v.cross/100,h=1-v.squeeze/100;
+  return {r,h,field:1/r**2,rho:1/(h*r*r)};
+};
+    (function draw({mountLab,model,panes,sky,heading,paint,noise,line,arrow,path,ring,dot,label,wave,tau,C,U}){
+  // Layered, seeded gas filaments keep their identity when a slider moves.
+  function gas(g,x,y,r,h,seed,fill){
+    const group=U.node(g,'g',{transform:`translate(${x} ${y}) scale(${r} ${h})`});
+    dot(group,0,0,1,fill);
+    for(let i=0;i<9;i++){
+      const a=noise(seed+i)*tau,q=.6*noise(seed+i+52);
+      dot(group,q*Math.cos(a),q*Math.sin(a),.27+.23*noise(i+1),fill);
+    }
+    for(let i=0;i<10;i++){
+      const a=i*2.4+seed;
+      path(group,wave(25,t=>{
+        const q=.04+.85*t,b=a+1.3*t+.08*Math.sin(12*t)+.09*noise(seed+i+t);
+        return [q*Math.cos(b),q*Math.sin(b)];
+      }),i%3?'#ffd59a':'#b7ecff',.009).setAttribute('opacity',.36);
+    }
+  }
+  function mist(g){
+    return paint(g,'mist',[[0,'#fff8cd',.95],[.15,'#ffa76d',.85],[.4,'#aa536c',.62],[.65,'#4269ad',.49],[1,'#279fbb',0]]);
+  }
+  function axes(b,end,min,max){
+    const x=t=>400+265*t/end,y=v=>282-222*(v-min)/(max-min);
+    for(let i=0;i<=end;i+=end===8?2:1){
+      line(b,x(i),60,x(i),282);label(b,x(i),305,i);
+    }
+    for(let i=min;i<=max;i++){
+      line(b,400,y(i),665,y(i));label(b,380,y(i)+5,i);
+    }
+    heading(b,350,'log₁₀（质量 / M⊙）','log₁₀（密度 / 初始参照密度）');
+    return {x,y};
+  }
+  mountLab('jeansCloud',(s,v)=>{
+    const [a,b]=panes(s),crit=model(v),ratio=v.cloud/crit;
+    sky(a);
+    const radius=110-10*v.density;
+    gas(a,175,178,radius,radius,12,mist(a));
+    ring(a,175,178,radius,C.blue,1,'3 5');
+    const at=Math.abs(ratio-1)<1e-9;
+    if(!at)for(let i=0;i<10;i++){
+      const c=Math.cos(i*tau/10),d=Math.sin(i*tau/10),r=radius+10,dr=ratio>1?-24:22;
+      arrow(a,175+c*r,178+d*r,c*dr,d*dr,ratio>1?C.mint:C.gold);
+    }
+    heading(a,0,'云的局部示意',at?'临界状态':ratio>1?'引力占优 · 向内':'热压占优 · 向外');
+    const {x,y}=axes(b,5,0,5);
+    path(b,wave(40,t=>[x(5*t),y(Math.log10(model({...v,density:5*t})))]),C.gold,3);
+    const height=y(Math.log10(v.cloud));
+    line(b,400,height,665,height,C.mint,2,'6 5');
+    dot(b,x(v.density),height,6,'white');
+    ring(b,x(v.density),y(Math.log10(crit)),6,C.gold,2);
+    return `金线为临界质量 ${crit.toFixed(1)} M⊙。白点为云质量 ${v.cloud} M⊙，${at?'恰好落在线上':ratio>1?'在线上方，满足收缩条件':'在线下方，未达到收缩条件'}。`;
+  },{key:'density',start:0,rate:.43});
+
+  mountLab('cloudFragments',(s,v)=>{
+    const [a,b]=panes(s),{peak,mass}=model(v),{x,y}=axes(b,8,0,5);
+    sky(a);
+    const fill=mist(a);
+    gas(a,175,170,140,140,17,fill);
+    for(let level=1;level<=2;level++){
+      if(peak<2*level)continue;
+      const scale=Math.min(1,.5+(peak-2*level)*1.8);
+      for(let i=0;i<(level===1?5:15);i++){
+        const k=i%5,t=k*tau/5+.12*v.logrho,q=75+10*noise(k);
+        const angle=Math.floor(i/5)*tau/3+k;
+        const d=level===1?0:25;
+        const r=scale*(level===1?54:18);
+        gas(a,175+q*Math.cos(t)+d*Math.cos(angle),174+q*Math.sin(t)+d*Math.sin(angle),r,r,i+30,fill);
+      }
+    }
+    heading(a,0,'层次示意  /  局部放大',peak>=4?'临界质量曾低至 10 M⊙ 或以下':peak>=2?'临界质量曾低至 100 M⊙ 或以下':'临界质量仍高于 100 M⊙');
+    line(b,x(v.knee),47,x(v.knee),282,C.muted,2,'5 5');
+    const point=t=>[x(t),y(Math.log10(model({...v,logrho:t}).mass))];
+    path(b,[point(0),point(v.knee)],C.mint,3);
+    path(b,[point(v.knee),point(8)],C.red,3);
+    dot(b,...point(v.logrho),7,C.gold);
+    ring(b,...point(v.knee),10,'white',1.5);
+    return `${v.logrho<=v.knee?'等温段':'绝热段'}：临界质量 ${mass.toFixed(2)} M⊙。整条路径的最低值为 ${(1000*10**(-v.knee/2)).toFixed(2)} M⊙。`;
+  },{key:'logrho',start:0,rate:.6});
+
+  mountLab('fluxFreezing',(s,v)=>{
+    const [a,b]=panes(s),{r,h,field,rho}=model(v);
+    sky(a);sky(b,350);
+    ring(a,175,174,117,C.muted,1.5,'5 4');
+    ring(b,525,174,117,C.muted,1.5,'5 4');
+    gas(a,175,174,r*117,h*117,4,mist(a));
+    U.node(a,'ellipse',{cx:175,cy:174,rx:117*r,ry:117*h,fill:'none',stroke:C.gold,'stroke-width':1.8});
+    for(let i=-4;i<=4;i++){
+      const X=175+26*i*r;
+      line(a,X,50,X,300,C.blue,1.65);
+      path(a,[[X-3,60],[X,54],[X+3,60]],C.blue,1.8);
+    }
+    ring(b,525,174,r*117,C.gold,2.5);
+    for(let i=-4;i<=4;i++)for(let j=-4;j<=4;j++)if(i*i+j*j<=17)dot(b,525+i*26*r,174+j*26*r,2.5,C.blue);
+    heading(a,0,'侧视  /  磁力线向上',`相对密度 ${rho.toFixed(2)}`);
+    heading(b,350,'沿场看  /  垂直截面',`相对场强 ${field.toFixed(2)}`);
+    return `横截面积剩下 ${(100*r*r).toFixed(2)}%，场强是原来的 ${field.toFixed(2)} 倍。沿场厚度剩下 ${(h*100).toFixed(1)}%，密度为原来的 ${rho.toFixed(2)} 倍。`;
+  },{key:'squeeze',start:0,rate:9});
+})({...(function instruments(U, C, text, dot) {
+  const tau = 2 * Math.PI;
+  const wave = (n, fn) => Array.from({length:n+1}, (_,i) => fn(i/n, i));
+  const noise = i => {
+    const v = Math.sin(i*134.57+31.17)*7943.37;
+    return v-Math.floor(v);
+  };
+  const label = (g,x,y,value,color='#f3f7f5',size=17,anchor='middle') =>
+    text(g,x,y,value,{'text-anchor':anchor,style:`font:500 ${size}px system-ui;fill:${color}`});
+  const line = (g,x,y,X,Y,color='#47616a',width=1,dash='none') =>
+    U.line(g,x,y,X,Y,color,{'stroke-width':width,'stroke-dasharray':dash});
+  const path = (g,points,color,width=2,dash='none',fill='none') =>
+    U.node(g,'path',{d:points.map(([x,y],i)=>`${i?'L':'M'}${x.toFixed(2)},${y.toFixed(2)}`).join(' '),
+      fill,stroke:color,'stroke-width':width,'stroke-linejoin':'round','stroke-dasharray':dash});
+  const ring = (g,x,y,r,c,width=1,dash='none') =>
+    dot(g,x,y,r,'none',{stroke:c,'stroke-width':width,'stroke-dasharray':dash});
+  function paint(g,key,stops) {
+    const id=g.ownerSVGElement.closest('.activity').id+'-'+key;
+    const grad=U.node(U.node(g,'defs',{}),'radialGradient',{id});
+    for (const [at,c,opacity=1] of stops) U.node(grad,'stop',{offset:at,'stop-color':c,'stop-opacity':opacity});
+    return `url(#${id})`;
+  }
+  function sky(g,x=0) {
+    U.node(g,'rect',{x:x+2,y:3,width:346,height:350,rx:6,fill:'#08121e'});
+    for(let i=1;i<=86;i++) dot(g,x+9+noise(i)*330,10+noise(-i)*332,.3+noise(i+450)**5,
+      i%3?'#c7ebff':'#ffdc9a',{opacity:.12+.55*noise(i+12)});
+  }
+  function sun(g,key,x,y,r,tint='#ff9741',edge='#c63922') {
+    dot(g,x,y,1.26*r,paint(g,key+'a',[[0,tint,.7],[.78,tint,.33],[1,tint,0]]));
+    dot(g,x,y,r,paint(g,key,[[0,'#fffad5'],[.52,tint],[.94,edge],[1,tint]]));
+    // Irregular bright and dark filaments follow the projected stellar limb.
+    for(const [k,c] of [[0,'#fff9ce'],[1,'#3d1227']]){
+      const d=wave(280,i=>{
+        const a=tau*i*107.32, q=r*.96*Math.sqrt(noise(331*i+71*k));
+        return `M${(x+q*Math.cos(a)).toFixed(1)},${(y+q*Math.sin(a)).toFixed(1)}l${(-Math.sin(a)*r*.036).toFixed(1)},${(Math.cos(a)*r*.036).toFixed(1)}`;
+      }).join('');
+      U.node(g,'path',{d,stroke:c,opacity:.24,'stroke-width':Math.max(.8,r*.014),'stroke-linecap':'round'});
+    }
+  }
+  function heading(g,x,title,sub){
+    label(g,x+175,29,title,C.mint,18);
+    label(g,x+175,337,sub,C.gold);
+  }
+  return {tau, wave, noise, label, line, path, ring, paint, sky, sun, heading};
+})(U, C, text, dot), model, mountLab, panes, U, C, dot, arrow});
+  })();</script></body></html>
