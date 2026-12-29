@@ -1,4 +1,5 @@
 import './v3-ch05-tests.mjs';
+import './v3-ch17-20-tests.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
